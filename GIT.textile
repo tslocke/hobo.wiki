@@ -25,7 +25,7 @@ git clone http://github.com/tablatom/hobo.git
 </code>
 </pre>
 
-If you would like to use mysql for the database instead of sqlite then use the -d command with rails generator and install the mysql gem
+To use mysql for the database instead of sqlite then use the -d command with rails generator and install the mysql gem
 
 <pre>
 <code>

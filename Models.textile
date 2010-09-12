@@ -5,4 +5,12 @@ ruby script/generate hobo_model <model_name>
 </code>
 </pre>
 
-where model name should be the singular model_name instead of ModelName or model_names.
+where <model_name> should be the singular model_name instead of the class name ModelName or the plural model_names.
+
+If the model is going to have views it needs a controller and you can create both model and controller at the same time by
+
+<pre>
+<code>
+ruby script/generate hobo_model_resource <model_name>
+</code>
+</pre>

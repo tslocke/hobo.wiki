@@ -77,11 +77,11 @@ Might look like this:
 <code>
 <index-page>  
   <content-body:>
-	     this is where you could replace the standard body with your own stuff
-        the index-page tag recalls the automatically generated 
-              index for the model, project in this case
-        the param attribute in the automatically generated template 
-              indicates which parts can be overridden
+	  this is where you could replace the standard body with your own stuff
+          the index-page tag recalls the automatically generated 
+        index for the model, project in this case
+          the param attribute in the automatically generated template 
+        indicates which parts can be overridden
   </content-body:>
 </index-page>
 </code>

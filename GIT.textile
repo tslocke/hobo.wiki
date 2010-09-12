@@ -3,7 +3,7 @@ There is now recipe for this on "hobo cookbook":http://cookbook.hobocentral.net/
 <pre>
 <code>
 gem update --system
-gem install --remote sqlite3-ruby  (windows gem install --remote sqlite3-ruby --version 1.2.2
+gem install sqlite3-ruby  (windows gem install sqlite3-ruby --version 1.2.2
 gem install rails --version 2.1.2
 
 rails <appname>

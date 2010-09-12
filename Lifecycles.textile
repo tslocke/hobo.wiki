@@ -143,7 +143,7 @@ Take a look at the lifecycle block in the user.rb model, originally it looks lik
 
     create :anybody, :signup, 
            :params => [:username, :email_address, :password, :password_confirmation],
-           :become => :active, :if => proc {|u| u.guest?}
+           :become => :active, :if => proc {|r| r.acting_user.guest?}
 
     transition :nobody, :request_password_reset, { :active => :active }, :new_key => true do
       UserMailer.deliver_forgot_password(self, lifecycle.key)
@@ -175,7 +175,7 @@ The state should remain :inactive during creation and the user gets a new key
 <code>
     create :anybody, :signup, 
            :params => [:username, :email_address, :password, :password_confirmation],
-           :become => :inactive, :if => proc {|u| u.guest?}, :new_key => true
+           :become => :inactive, :if => proc {|r| r.acting_user.guest?}, :new_key => true
 </code>
 </pre>
 
@@ -185,7 +185,7 @@ A code block is added to create to get it to email the new user an activation li
 <code>
     create :anybody, :signup, 
            :params => [:username, :email_address, :password, :password_confirmation],
-           :become => :inactive, :if => proc {|u| u.guest?}, :new_key => true do
+           :become => :inactive, :if => proc {|r| r.acting_user.guest?}, :new_key => true do
       UserMailer.deliver_activation(self, lifecycle.key)
     end
 </code>

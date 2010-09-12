@@ -20,3 +20,10 @@ The model.content_columns is a call to an ActiveRecord method.
     end</pre></code>
 
 POROs (Plain Old Ruby Objects) don't have a belongs_to class method.
+
+<b>rapid_forms.dryml (line 17 or so)</b>
+
+<pre><code>
+["#{pname}[#{field}]", val] unless val.nil? || field.to_sym.in?(this.class.attr_protected) || (this.new_record? && val == this.class.column(field).default)</pre></code>
+
+The this.class.attr_protected is a call to ActiveRecord.

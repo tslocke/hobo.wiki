@@ -12,3 +12,4 @@ Please add your ideas for features that should be highlighted here.
 * Lifecycles, email verification example
 * Viewhints, tweaking forms without overrides
 * Hobo ruby extensions like .* and .try
+* Collections and cards

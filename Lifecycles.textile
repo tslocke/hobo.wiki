@@ -134,14 +134,7 @@ And this is how you can use the lifecycle from your code:
 
 h3. Example - email verification after signup
 
-Lifecycles allow you to set up email account verification.
-
-<i>These instructions will probably change in the future but here is how you can get it working now.</i>
-
-For example email verification on new account signups can be done like this:
-
-We will need to change some things in the default lifecycle code in the user model user.rb
-originally it looked like this
+Take a look at the lifecycle block in the user.rb model, originally it looks like this
 <pre>
 <code>
   lifecycle do
@@ -163,7 +156,7 @@ originally it looked like this
 </code>
 </pre>
 
-First we change the initial state to :inactive and then we have to add the :active state back
+To add the activation step, change the initial state to :inactive and add the :active state back
 
 <pre>
 <code>
@@ -176,7 +169,7 @@ First we change the initial state to :inactive and then we have to add the :acti
 </code>
 </pre>
 
-After creation we need the state to become :inactive and we need to tell it to create a new key 
+The state should remain :inactive on signup and it should get a new key 
 
 <pre>
 <code>
@@ -188,7 +181,7 @@ After creation we need the state to become :inactive and we need to tell it to c
 </code>
 </pre>
 
-Now add a code block to get it to email the new user an activation link.
+A code block is added to create to get it to email the new user an activation link
 
 <pre>
 <code>
@@ -198,12 +191,11 @@ Now add a code block to get it to email the new user an activation link.
            :become => :inactive, :if => proc {|_, u| u.guest?}, :new_key => true do
       UserMailer.deliver_activation(self, lifecycle.key)
     end
-
-...
+ ...
 </code>
 </pre>
 
-Add the transition from inactive to active, which requires a valid key
+Then a transition from :inactive to :active, which requires a valid key
 
 <pre>
 <code>
@@ -232,7 +224,7 @@ Now to get the activation email sent to the user, in the UserMailer model add an
 </code>
 </pre>
 
-This will require and erb template to format the email: app/views/user_mailer/activation.erb
+This will require an erb template to format the email: app/views/user_mailer/activation.erb
 
 <pre>
 <code>
@@ -268,7 +260,5 @@ class UsersController < ApplicationController
 end
 </code>
 </pre>
-
-It should be working now.  
 
 For email delivery to work there needs to be a functioning email delivery system on your server, postfix etc...

@@ -108,7 +108,7 @@ Fields are defined here
 </code>
 </pre>
 
-"name" is a good field to define in the model because if you define it, later you can reference a model with "this" and the convention will be to use the name field when creating links to the model record.  Also model.to_s will return the name field value.
+"name" is a good field to define in the model because if you define it, later you can reference a model with "this" and the convention will be to use the name field when creating links to the model record.  Also &lt;model&gt;.to_s will return the name field value.
 
 Here are some examples of different field definitions
 

@@ -25,3 +25,13 @@ Polymorphic tags now support a "base definition" which handles the stuff common 
 @<def tag="card" for="Product"><card merge> ... </card></def>@
 
 That call to @<card>@ is not an infinite recursive loop - it will give you the basic card structure.
+
+h2. @<collection>@ is not polymorphic anymore.
+
+So if you have things like
+
+@@@
+<def tag="collection" for="Product">...
+@@@
+
+You need to remove that and instead put the markup directly where it's being used, or define your own tag with it's own distinct name.

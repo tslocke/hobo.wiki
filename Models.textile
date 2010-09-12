@@ -1,0 +1,8 @@
+You can use a hobo generator to create a model
+<pre>
+<code>
+ruby script/generate hobo_model <model_name>
+</code>
+</pre>
+
+where model name should be the singular model_name instead of ModelName or model_names.

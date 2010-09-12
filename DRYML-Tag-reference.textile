@@ -1,1 +1,1 @@
-[[table_tag]]
+[[&lt;table&gt;]]

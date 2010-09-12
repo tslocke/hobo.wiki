@@ -1,3 +1,8 @@
+OUT OF DATE
+
+Current lifecycle documentation here"http://cookbook.hobocentral.net/manual/lifecycles":http://cookbook.hobocentral.net/manual/lifecycles
+
+
 Lifecycles are a feature of Hobo that lets you describe the possible states that a model object can be in, and define transitions between those states. Hobo can then use this information to generate some controller code for you (e.g. it automatically creates basic pages for all transitions).
 
 h3. Lifecycle definition

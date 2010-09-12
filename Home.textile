@@ -14,7 +14,7 @@ Documentation:
 * [[Tutorials]]
 * [[Installation]]
 * [[DRYML]]
-* [[Tag reference]]
+* [[Tags]]
 * [[Models]]
 * [[Ajax]]
 * [[Uploading]] with *"attachment_fu":http://svn.techno-weenie.net/projects/plugins/attachment_fu/README*

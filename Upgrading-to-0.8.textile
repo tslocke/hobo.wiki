@@ -1,4 +1,4 @@
-.h2 Extending tags
+h2. Extending tags
 
 Extending existing tags works differently now.
 
@@ -8,7 +8,7 @@ instead use:
 
 @<extend tag="foo">@ and @<old-foo>@
 
-.h2 Polymorphic tags
+h2. Polymorphic tags
 
 Polymorphic tags now support a "base definition" which handles the stuff common to all type-specific variations, so e.g. you can do this:
 

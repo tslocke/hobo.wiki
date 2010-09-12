@@ -1,6 +1,7 @@
 * [[card]]
 * [[edit-page]]
 * [[form]]
+* [[flash-messages]]
 * [[index-page]]
 * [[new-page]]
 * [[section]]

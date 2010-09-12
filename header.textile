@@ -2,10 +2,6 @@ table{border:1px solid black}.
 |_.Attribute|_.Description|_.Default Value|_.Example|
 |empty|display header if body is blank|not to display if blank|&nbsp;|
 
-table{border:1px solid black}.
-|_.Parameter|_.Tag|_.Description|_.Default Content|
-|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
-
 Base &lt;header&gt; tag defined in rapid_document_tags.dryml
 <pre>
 <code>

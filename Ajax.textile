@@ -1,0 +1,72 @@
+How about some ajaxified links or buttons?
+
+Inside your DRYML you can do this
+
+<pre>
+<code>
+          <%= link_to_remote( "remove project",
+              :url => { :action => :rem_proj, :id => this.id } )
+          %>  
+</code>
+</pre>
+
+Which creates a link to call a custom controller method rem_proj.  So in the controller we will need:
+
+<pre>
+<code>
+class UsersController < ApplicationController
+
+  def rem_proj
+    mp = Project.find(params["id"])
+    mp.status = "hidden"
+    mp.save
+  end
+
+</code>
+</pre>
+
+But what if you want a partial update on the page to make the hidden project disappear?  Lets define a tag for the content of this page in app/views/taglib/application.dryml
+<pre>
+<code>
+<def tag="user-projects">
+	
+  <section part="userproject">
+
+	 <section if="&(not (@new_projects.nil? or @new_projects.length==0))">
+	  <h1>New Projects</h1>			  
+
+      <table-plus with="&@new_projects" fields="this,activity_type,abs_proj,shop,dept,cat_manager,done_by">  	
+        <header: replace/>
+		
+        <controls:>
+          <%= link_to_remote( "remove project",
+              :update => "userproject",
+              :url => { :action => :rem_proj, :id => this.id } )
+          %>  
+        </controls:>
+		
+        <empty-message:>
+          No projects
+        </empty-message:>
+      </table-plus> 		
+	</section>
+	 
+  </section>
+
+</def> 
+</code>
+</pre>
+
+And then call it from the show.dryml
+
+<pre>
+<code>
+<show-page>
+  <content-header:>
+  </content-header:>
+  <content-body:>
+       <user-projects/>
+  </content-body:>
+</show-page>
+</code>
+</pre>

@@ -88,7 +88,7 @@ How about some view code? <project>/app/views/import_project/new.dryml
 <new-page>
   <form: enctype="multipart/form-data">
     <label>Choose File</label>
-    <input type="file" name="#{param_name_for this, :uploaded_data}"/>
+    <input type="file" name="import_project[uploaded_data]"/>
     <submit label="Upload File"/>
   </form:>
 </new-page></code>

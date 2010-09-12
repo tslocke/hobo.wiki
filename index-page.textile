@@ -6,7 +6,7 @@ table{border:1px solid black}.
 |body|&lt;body&gt;|page body||
 |content|&lt;content&gt;|&nbsp;|content-header content-body|
 |content-header|&lt;header&gt;|&nbsp; |heading, count|
-|heading|&lt;h2&gt;|page heading|page title|
+|heading|&lt;h2&gt;|page heading|model name|
 |count|&lt;p&gt;|page heading|record count|
 |content-body|&lt;section&gt;|&nbsp;|new link, navigation controls, collection|
 |top-page-nav|&lt;page-nav&gt;|navigation control||

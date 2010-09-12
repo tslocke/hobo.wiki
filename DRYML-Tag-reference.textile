@@ -1,3 +1,5 @@
+The "Hobo Cookbook":http://cookbook.hobocentral.net/ has a very nice tag reference.
+<br/>
 * [[account-nav]]
 * [[ajax-progress]]
 * [[card]]

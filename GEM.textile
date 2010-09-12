@@ -6,6 +6,6 @@ From Try It tutorial - for more complete instruction *"click here":http://hoboce
      gem update --system
      gem install rails --include-dependencies   
      gem sources -a http://gems.github.com
-     gem install hobo
+     gem install hobo --include-dependencies   
 </code>
 </pre>

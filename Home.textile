@@ -1,4 +1,4 @@
-.h2 Upgrading to Hobo 0.8
+h2. Upgrading to Hobo 0.8
 
 Please see [[upgrading to 0.8]] for the latest low-down on things you'll need to watch out for when upgrading.
 

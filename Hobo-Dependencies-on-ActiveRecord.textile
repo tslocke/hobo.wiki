@@ -1,0 +1,13 @@
+Just opening up a wiki page to track dependencies that Hobo and Rapid make on Active Record.
+
+<b>rapid_helper.rb (line143)</b>
+
+  def standard_fields(model, include_timestamps=false)
+    fields = model.attr_order.*.to_s & model.content_columns.*.name
+    raise fields.to_s
+    fields -= %w{created_at updated_at created_on updated_on deleted_at} unless include_timestamps
+    fields.reject! { |f| model.never_show? f }
+    fields
+  end
+
+The model.content_columns is a call to an ActiveRecord method.

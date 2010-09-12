@@ -23,3 +23,4 @@ Existing Documentation:
 * [[Models]]
 * [[Security/Permissions]]
 * [[Ajax]]
+* [[Uploading with attachment_fu]]

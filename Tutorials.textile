@@ -4,4 +4,4 @@
 
 Past tutorials which may not work with current Hobo are:
 <br/>
-Try It*"create an app in two minutes":http://hobocentral.net/two-minutes*
+*"Try It":http://hobocentral.net/two-minutes*create an app in two minutes

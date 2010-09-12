@@ -1,0 +1,10 @@
+table{border:1px solid black}.
+|_.Parameter|_.Tag|_.Description|_.Default Content|
+|default|"&lt;do&gt;":http://github.com/tablatom/hobo/wikis/do |&nbsp;|&nbsp;|
+
+&lt;item-label&gt; tag defined in rapid_document_tags.dryml 
+<pre>
+<code>
+<def tag="item-value"><td merge-attrs><do param="default"/></td></def>
+</code>
+</pre>

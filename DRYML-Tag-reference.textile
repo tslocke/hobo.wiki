@@ -10,6 +10,7 @@
 * [[header]]
 * [[index-page]]
 * [[item-label]]
+* [[item-value]]
 * [[javascript]]
 * [[live-search]]
 * [[main-nav]]

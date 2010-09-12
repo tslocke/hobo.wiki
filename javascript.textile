@@ -2,11 +2,7 @@ table{border:1px solid black}.
 |_.Attribute|_.Description|_.Default Value|_.Example|
 |name|comma separted list of javascript includes|&nbsp;|&nbsp;|
 
-table{border:1px solid black}.
-|_.Parameter|_.Tag|_.Description|_.Default Content|
-|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
-
-Base &lt;do&gt; tag defined in core.dryml
+&lt;javascript&gt; tag defined in rapid_pages.dryml
 <pre>
 <code>
 <def tag="javascript" attrs="name">

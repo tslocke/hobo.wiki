@@ -96,3 +96,30 @@ end
 
 </code>
 </pre>
+
+Fields are defined here
+
+<pre>
+<code>
+  fields do
+    name :string
+    timestamps
+  end
+</code>
+</pre>
+
+"name" is a good field to define in the model because if you define it, later you can reference a model with "this" and the convention will be to use the name field when creating links to the model record.  Also model.to_s will return the name field value.
+
+Here are some examples of different field definitions
+
+<pre>
+<code>
+  fields do
+    name :string
+    in_use :boolean, :default => false
+    timestamps
+  end
+</code>
+</pre>
+
+The boolean field will be stored as a tinyint(1) where 0=false and 1=true if using MySQL

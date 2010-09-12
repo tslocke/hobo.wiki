@@ -1,0 +1,34 @@
+appears to be polymorphic
+table{border:1px solid black}.
+|_.Attribute|_.Description|_.Default Value|_.Example|
+|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
+
+
+table{border:1px solid black}.
+|_.Parameter|_.Tag|_.Description|_.Default Content|
+|&nbsp;|&lt;&gt;|&nbsp;|&nbsp;|
+
+&lt;name&gt; tag defined in rapid.dryml 
+<pre>
+<code>
+<def tag="name"><%= 
+  if this.nil?
+    nil_view
+  else
+    name_tag = find_polymorphic_tag("name")
+    if name_tag != "name"
+      send(name_tag)
+    elsif this.is_a?(Array) && this.respond_to?(:proxy_reflection)
+      count
+    elsif this.is_a? Class and this < ActiveRecord::Base
+      this.name.pluralize.titleize
+    elsif (name_attr = this.class.try.name_attribute) && can_view?(this, name_attr)
+      view(merge_attrs(attributes, {:field => name_attr}))
+    elsif can_view?(this)
+      this.to_s
+    end
+  end
+%></def>
+
+</code>
+</pre>

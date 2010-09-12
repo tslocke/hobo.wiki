@@ -57,7 +57,7 @@ require 'lib/attachment_fu_patch.rb'
 </code>
 </pre>
 
-I put it here
+I put it here: environment.rb
 
 <pre>
 <code>

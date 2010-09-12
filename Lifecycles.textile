@@ -185,7 +185,7 @@ A code block is added to create to get it to email the new user an activation li
 <code>
     create :anybody, :signup, 
            :params => [:username, :email_address, :password, :password_confirmation],
-           :become => :inactive, :if => proc {|_, u| u.guest?}, :new_key => true do
+           :become => :inactive, :if => proc {|u| u.guest?}, :new_key => true do
       UserMailer.deliver_activation(self, lifecycle.key)
     end
 </code>

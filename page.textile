@@ -9,7 +9,7 @@ table{border:1px solid black}.
 |head|&lt;head&gt;|&nbsp;|&nbsp;|
 |title|&lt;title&gt;|&nbsp;|&nbsp;|
 |stylesheets|&lt;do&gt;|&nbsp;|&nbsp;|
-|scripts|&lt;do&gt;|&nbsp;|&nbsp;|
+|scripts|"&lt;do&gt;":http://github.com/tablatom/hobo/wikis/|&nbsp;|&nbsp;|
 |javascript|&lt;javascript&gt;|&nbsp;|&nbsp;|
 |body|&lt;body&gt;|&nbsp;|&nbsp;|
 |fix-ie6|&lt;if-ie&gt;|&nbsp;|&nbsp;|

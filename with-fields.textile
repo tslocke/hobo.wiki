@@ -1,5 +1,6 @@
 table{border:1px solid black}.
 |_.Attribute|_.Description|_.Default Value|_.Example|
+|fields|the fields to iterate over|nil|fields="&all_attributes"|
 
 table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|

@@ -19,6 +19,7 @@ If you are not behind a restrictive firewall you can use the faster git:// proto
 
 <pre>
 <code>
+gem install rails --include-dependencies
 
 rails <appname>
 cd <appname>/vendor/plugins

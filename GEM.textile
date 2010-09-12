@@ -4,7 +4,7 @@ Ruby needs to be installed first.  If you are on windows download ruby186-26.exe
 <pre>
 <code>
      gem update --system
-     gem install rails
+     gem install rails --version 2.1.2
      gem sources -a http://gems.github.com
      gem install hobo 
 </code>

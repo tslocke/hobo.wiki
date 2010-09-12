@@ -6,7 +6,7 @@ table{border:1px solid black}.
 |no-wrapper|&nbsp;|&nbsp;|&nbsp;|
 |truncate|&nbsp;|&nbsp;|&nbsp;|
 
-&lt;view&gt; tag defined in rapiddryml 
+&lt;view&gt; tag defined in rapid.dryml 
 <pre>
 <code>
 <def tag="view" attrs="inline, block, if-blank, no-wrapper, truncate"><%=

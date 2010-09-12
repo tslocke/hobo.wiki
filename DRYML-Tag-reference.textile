@@ -5,6 +5,7 @@
 * [[header]]
 * [[index-page]]
 * [[new-page]]
+* [[page]]
 * [[section]]
 * [[show-page]]
 * [[table-plus]] 

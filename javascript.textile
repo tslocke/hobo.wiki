@@ -1,0 +1,23 @@
+table{border:1px solid black}.
+|_.Attribute|_.Description|_.Default Value|_.Example|
+|name|&nbsp;|&nbsp;|&nbsp;|
+
+table{border:1px solid black}.
+|_.Parameter|_.Tag|_.Description|_.Default Content|
+|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
+
+Base &lt;do&gt; tag defined in core.dryml
+<pre>
+<code>
+<def tag="javascript" attrs="name">
+  <if test="&name.is_a?(Symbol)">
+    <%= javascript_include_tag name %>
+  </if>
+  <else>
+    <repeat with="&comma_split(name)">
+      <%= javascript_include_tag this %>
+    </repeat>
+  </else>
+</def>
+</code>
+</pre>

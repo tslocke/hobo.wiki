@@ -1,6 +1,6 @@
 Just opening up a wiki page to track dependencies that Hobo and Rapid make on Active Record.
 
-<b>rapid_helper.rb (line143)</b>
+<b>rapid_helper.rb (line 143)</b>
 <pre><code>
   def standard_fields(model, include_timestamps=false)
     fields = model.attr_order.*.to_s & model.content_columns.*.name
@@ -8,6 +8,15 @@ Just opening up a wiki page to track dependencies that Hobo and Rapid make on Ac
     fields -= %w{created_at updated_at created_on updated_on deleted_at} unless include_timestamps
     fields.reject! { |f| model.never_show? f }
     fields
-  end
-</pre></code>
+  end</pre></code>
+
 The model.content_columns is a call to an ActiveRecord method.
+
+<b>hobo_fields/model_extension.rb (line 79)</b>
+
+<pre><code>
+    class << self
+      alias_method_chain :belongs_to, :field_declarations
+    end</pre></code>
+
+POROs (Plain Old Ruby Objects) don't have a belongs_to class method.

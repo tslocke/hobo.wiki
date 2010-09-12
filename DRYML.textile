@@ -1,3 +1,5 @@
+There is a good up to date DRYML Guide here "PDF":http://hobousers.googlegroups.com/web/Hobo%20DRYML%20Guide%202008-11-07.pdf?gsc=i4vfaQsAAABahkA3idBHEqDVVZbq9vOT
+
 Hobo automatically generates views but as apps get more complex the developers will need to customize the views.  This is an attempt to explain how DRYML works.
 
 Types of views: (this example assumes a "project" model and controller)

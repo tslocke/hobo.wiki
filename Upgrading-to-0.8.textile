@@ -30,8 +30,6 @@ h2. @<collection>@ is not polymorphic anymore.
 
 So if you have things like
 
-@@@
-<def tag="collection" for="Product">...
-@@@
+@<def tag="collection" for="Product">...@
 
 You need to remove that and instead put the markup directly where it's being used, or define your own tag with it's own distinct name.

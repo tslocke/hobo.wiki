@@ -80,7 +80,7 @@ Rails::Initializer.run do |config|
 </code>
 </pre>
 
-How about some view code? <project>/app/view/import_project/new.dryml
+How about some view code? <project>/app/views/import_project/new.dryml
 <pre>
 <code>
 <%= error_messages_for :import_project %>

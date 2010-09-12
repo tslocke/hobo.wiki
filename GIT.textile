@@ -1,3 +1,5 @@
+There is now recipe for this on "hobo cookbook":http://cookbook.hobocentral.net/recipes/4-create-a-new-hobo-app-on
+
 <pre>
 <code>
 gem update --system

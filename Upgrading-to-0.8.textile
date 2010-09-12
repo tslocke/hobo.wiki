@@ -1,5 +1,7 @@
 This page provides a place to collect all the issues people are hitting with upgrading their apps to Hobo 0.8. Feel free to add you own tips, but remember that you'll confuse people if the issue was in fact peculiar to yourself! If you're unsure, try posting on the Hobo Users forum first.
 
+h2. Generators 
+
 You need to run some generators again. Be careful not to overwrite your code! The ‘d’ option to see the differences is useful. You might want (with the user model in particular) to just create a new blank Hobo app with the hobo command and compare the files manually. Run these generators:
 
 <pre><code>

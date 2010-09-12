@@ -111,7 +111,7 @@ It was just a @<div class="nav">@ anyway. Remove any calls to it, or redefine it
 
 h2. @<collection-preview>@ is gone
 
-Replace occurrences with
+Replace occurrences with something like:
 
 <pre><code>
 <div class="collection-preview">
@@ -122,4 +122,25 @@ Replace occurrences with
 </div>
 </code></pre>
 
+h2. @<ul>@ is now a static tag
+
+Replace:
+
+<pre><code>
+<ul with="&...">
+ <li:>...</li:>
+</ul>
+</code></pre>
+
+with:
+
+<pre><code>
+<ul>
+ <li repeat="&...">...</li>
+</ul>
+</pre></code>
+
+h2. @Hobo.applyEvents@ (javascript) is gone
+
+Remove @<body onload="Hobo.applyEvents();">@ if called directly in any views
 

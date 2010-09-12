@@ -70,3 +70,16 @@ And then call it from the show.dryml
 </show-page>
 </code>
 </pre>
+Now for the controller code:
+<pre>
+<code>
+  def show
+    @user = current_user
+    @new_projects      = @user.new_projects       if params["sort"].nil?
+    @new_projects      = @user.new_projects.sort      {|a,b| a[params["sort"]] <=> b[params["sort"]]} unless params["sort"].nil?
+  end
+
+
+
+</code>
+</pre>

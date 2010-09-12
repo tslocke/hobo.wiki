@@ -1,5 +1,7 @@
 "Reprint of hobo users group post":http://groups.google.com/group/hobousers/browse_thread/thread/35005bd2cff2f675?hl=en
 
+<pre>
+<code>
 To recap what we found for windows users:
 
 After these steps:
@@ -59,3 +61,6 @@ Voila!
 Now for Tom to help us not to need these steps!
 
 Owen 
+
+</code>
+</pre>

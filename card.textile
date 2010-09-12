@@ -1,0 +1,9 @@
+polymorhic: &lt;card for="[ModelName]"&gt;
+table{border:1px solid black}.
+|_.Attribute|_.Description|_.Default Value|_.Example|
+
+table{border:1px solid black}.
+|_.Parameter|_.Tag|_.Description|_.Default Content|
+|default|&lt;card&gt;|card|&lt;header&gt;|
+|header|&lt;header:&gt;|||
+|heading|&lt;h4&gt;|&nbsp;|&lt;a&gt;&lt;name&gt;&lt;/a&gt;|

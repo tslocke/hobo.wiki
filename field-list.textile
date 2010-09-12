@@ -4,7 +4,7 @@ table{border:1px solid black}.
 
 table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|
-|#{this_field.to_s.sub('?', '')}-label|"&lt;item-label&gt;":http://github.com/tablatom/hobo/wikis/item-label |&nbsp;|&lt;label&gt;|
+|[fieldname]-label|"&lt;item-label&gt;":http://github.com/tablatom/hobo/wikis/item-label |&nbsp;|&lt;label&gt;|
 |label|"&lt;do&gt;":http://github.com/tablatom/hobo/wikis/do |&nbsp;|&lt;%= this_field.to_s.titleize %&gt;|
 |[fieldname]-view|"&lt;item-value&gt;":http://github.com/tablatom/hobo/wikis/item-value |&nbsp;|&lt;view&gt;|
 |view|"&lt;do&gt;":http://github.com/tablatom/hobo/wikis/do |&nbsp;|&lt;[fieldname]-tag&gt;|

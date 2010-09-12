@@ -1,0 +1,19 @@
+table{border:1px solid black}.
+|_.Parameter|_.Tag|_.Description|_.Default Content|
+|item|&lt;li&gt;|&nbsp;|&nbsp;|
+|default|"&lt;do&gt;":http://github.com/tablatom/hobo/wikis/do |&nbsp;|&nbsp;|
+|card|"&lt;card&gt;":http://github.com/tablatom/hobo/wikis/card |&nbsp;|&nbsp;|
+
+&lt;collection&gt; tag defined in rapid_generics.dryml 
+<pre>
+<code>
+<def tag="collection">
+  <ul class="collection #{collection_name :dasherize => true}" merge-attrs unless="empty?">
+    <li param="item" class="#{scope.even_odd} #{model_id_class}" repeat="&select_viewable">
+      <do param="default"><card param/></do>
+    </li>
+  </ul>
+  <empty-collection-message param="empty-message"/>
+</def>
+</code>
+</pre>

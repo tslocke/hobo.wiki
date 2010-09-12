@@ -9,3 +9,34 @@ Types of views: (this example assumes a bird model and controller)
 * _<partial>.dryml - Partial page for ajax page updates
 
 What do the automatically generated dryml templates look like?
+
+<pre>
+<code>
+
+<def tag="index-page" for="Project">
+  <page merge title="Projects">
+    <body: class="index-page project" param/>
+
+    <content: param>
+      <header param="content-header">
+        <h2 param="heading">Projects</h2>
+
+        <p param="count" if>There <count prefix="are"/></p>
+      </header>
+
+      <section param="content-body">
+
+        <a action="new" to="&model" merge-params/>      
+
+        <page-nav param="top-page-nav"/>
+
+        <collection param/>
+
+        <page-nav param="bottom-page-nav"/>
+      </section>
+    </content:>
+  </page>
+</def>
+
+</code>
+</pre>

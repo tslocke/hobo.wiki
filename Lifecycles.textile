@@ -4,30 +4,50 @@ h3. Lifecycle definition
 
 Lifecycles are declared in the model class inside a block:
 
-<code>lifecycle do
+<pre>
+<code>
+lifecycle do
 ...
-end</code>
+end
+</code>
+</pre>
 
 Inside the block, you can use the methods listed below to define the states and transitions:
 
-<code>state :active [, :inactive, :blocked, ...]</code>
+<pre>
+<code>
+state :active [, :inactive, :blocked, ...]
+</code>
+</pre>
 
 Defines a list of states in which the model object can be.
 
-<code>state :active { ... }</code>
+<pre>
+<code>
+state :active { ... }
+</code>
+</pre>
 
 The code inside the given block will be executed on the object after it completes transition to the given state.
 
-<code>initial_state :inactive { ... }</code>
+<pre>
+<code>
+initial_state :inactive { ... }
+</pre>
+</code>
 
 Defines a state, indicating that after the object is created, it should be set to this state.
 
-<code>create :anybody, :signup,
+<pre>
+<code>
+create :anybody, :signup,
     :params => [:username, :email, :password, ...],
     :become => :inactive,
     :new_key => true,
     :if => Proc.new {...} / :method_name
-    do ... end</code>
+    do ... end
+</code>
+</pre>
 
 Defines a creator action, that is, an action which creates the model object. Declaring such action (named "signup" here) will make Hobo automatically create two controller actions for you:
 
@@ -38,7 +58,7 @@ The parameters that create accepts are:
 
 * first parameter - tells who can run the action:
 ** :anybody - anyone can (even guest users); in the case of the user signup action, we obviously want guest users to be able to sign up
-** :nobody - no one can call it directly, and the controller actions will not be created; this action will be called only manually in your code, like this: @object.lifecycle.signup(:nobody)
+** :nobody - no one can call it directly, and the controller actions will not be created; this action will be called only manually in your code, like this: <code>@object.lifecycle.signup(:nobody)</code>
 ** :self - can only be called if self == current_user (only makes sense in User model)
 ** name of a relationship (e.g. :owner) - can be called if current user is assigned to that field (current_user == self.owner); if the field is empty, then current_user is assigned to it during the action
 ** [:owner, :admin, ...] - as above, but gives several possibilities
@@ -46,15 +66,19 @@ The parameters that create accepts are:
 * :params - a list of form fields whose values will be assigned to the object's attributes (other fields are ignored)
 * :become - the state that the object will be put in (unnecessary if you have defined initial_state)
 * :new_key - if true, it will generate a new activation key and store it in a model field
-* :if - a condition that must be met before the action can be run; given either as a block { |model_object, current_user| ... }, or as a method name (:method_name, called as @model_object.method_name(current_user))
+* :if - a condition that must be met before the action can be run; given either as a block { |model_object, current_user| ... }, or as a method name (:method_name, called as <code>@model_object.method_name(current_user)</code>)
 * if a block is given, it will be executed on the object after the action is completed
 
-<code>transition :with_key, :activate,
+<pre>
+<code>
+transition :with_key, :activate,
     {:inactive => :active} / {[:inactive, :blocked, ...] => :active},
     :update => [:password, :password_confirmation, ...],
     :new_key => true,
     :if => ...,
-    do ... end</code>
+    do ... end
+</code>
+</pre>
 
 Defines a transition action, i.e. an action that switches the model object from one state to another. Just like create definition, this will create two actions for you. The do_something action will assign parameters from the form to an existing object, check conditions, change its state, save it, and run callback code.
 
@@ -65,11 +89,19 @@ Parameters to transition definition are:
 * :update - like :params in create
 * :new_key, :if, block - like in create
 
-<code>precondition { ... }</code>
+<pre>
+<code>
+precondition { ... }
+</pre>
+</code>
 
 Precondition block defines conditions that must be satisfied before any creator action may be executed. Commands in the block are executed on the object that is being created (using instance_eval), and it will only be created if the last one returns true.
 
-<code>invariant { ... }</code>
+<pre>
+<code>
+invariant { ... }
+</pre>
+</code>
 
 This is similar to precondition in that it also defines a condition, but this time the condition is verified before any transition or creation action.
 
@@ -78,7 +110,9 @@ h3. Lifecycle usage
 
 And this is how you can use the lifecycle from your code:
 
-<code># generate an activation key
+<pre>
+<code>
+# generate an activation key
 @obj.lifecycle.generate_key
 
 # run a creator action 'signup'
@@ -92,7 +126,9 @@ And this is how you can use the lifecycle from your code:
 @obj.lifecycle.can_activate?(user, [attributes...])
 
 # switch to a state, without calling a transition (it takes into account the invariants and state callback blocks)
-@obj.lifecycle.become :active</code>
+@obj.lifecycle.become :active
+</code>
+</pre>
 
 
 h3. Example - email verification after signup

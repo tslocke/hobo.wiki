@@ -9,6 +9,7 @@
 * [[flash-messages]]
 * [[header]]
 * [[index-page]]
+* [[item-label]]
 * [[javascript]]
 * [[live-search]]
 * [[main-nav]]

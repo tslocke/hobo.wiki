@@ -262,3 +262,5 @@ end
 </pre>
 
 For email delivery to work there needs to be a functioning email delivery system on your server e.g. postfix.
+
+During development, one can tail -f the development.log, the email will show up there, and paste the link back out of it into a browser to activate the account.

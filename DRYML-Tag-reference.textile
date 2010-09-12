@@ -1,4 +1,5 @@
 h2.TABLE
+
 params:
 * thead
 * #{scope.field_name}-heading

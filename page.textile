@@ -1,4 +1,4 @@
-page is used by and wraps the content of the &lt;index-pageg&gt; &lt;show-page&gt;  &lt;edit-page&gt;  and &lt;new-page&gt; 
+page is used by and wraps the content of the tags &lt;index-pageg&gt;, &lt;show-page&gt;,  &lt;edit-page&gt;,  and &lt;new-page&gt; 
 table{border:1px solid black}.
 |_.Attribute|_.Description|_.Default Value|_.Example|
 |title|&nbsp;|&nbsp;|&nbsp;|

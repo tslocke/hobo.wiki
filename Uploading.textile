@@ -1,6 +1,6 @@
 What if you want to upload a file to your app?  You can use the  *"attachment_fu":http://svn.techno-weenie.net/projects/plugins/attachment_fu/README* plugin 
 
-The model code needs filename and size and perhaps other fields depending on you're implementation, surf over to techno-weenie for info on what attachment_fu supports
+The model code needs filename and size and perhaps other fields depending on your implementation, surf over to techno-weenie for info on what attachment_fu supports
 <pre>
 <code>
   fields do

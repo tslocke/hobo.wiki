@@ -2,6 +2,6 @@ From Try It tutorial - for more complete instruction *"click here":http://hoboce
 <br/>
 
 <code>gem update --system
-<br/>gem sources -a http://gems.github.com
-<br/>gem install hobo
+gem sources -a http://gems.github.com
+gem install hobo
 </code>

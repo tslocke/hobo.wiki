@@ -1,0 +1,13 @@
+wrapper for ajax-progress text
+
+<pre>
+<code>
+<def tag="ajax-progress">
+  <div id="ajax-progress">
+    <div>
+      <span id="ajax-progress-text"></span>
+    </div>
+  </div>
+</def>
+</code>
+</pre>

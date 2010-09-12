@@ -2,5 +2,5 @@ From Try It tutorial - for more complete instruction *"click here":http://hoboce
 <br/>
 
 @gem update --system@
-@gem sources -a http://gems.github.com@
-@gem install hobo@
+<br/>@gem sources -a http://gems.github.com@
+<br/>@gem install hobo@

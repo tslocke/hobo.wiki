@@ -22,7 +22,7 @@
 * [[page-scripts]]
 * [[section]]
 * [[show-page]]
+* [[table]]
 * [[table-plus]] 
-* [[table tag]]
 * [[view]]
 * [[with-fields]]

@@ -104,3 +104,22 @@ For each additional sub-site (e.g. admin) include the sub-site specific auto tag
 <include src="taglibs/auto/admin/rapid/pages"/>
 <include src="taglibs/auto/admin/rapid/forms"/>
 </code></pre>
+
+h2. @<nav>@ is gone
+
+It was just a @<div class="nav">@ anyway. Remove any calls to it, or redefine it yourself.
+
+h2. @<collection-preview>@ is gone
+
+Replace occurrences with
+
+<pre><code>
+<div class="collection-preview">
+ <header>
+   <h3>Your title</h3>
+ </header>
+ <collection/>
+</div>
+</code></pre>
+
+

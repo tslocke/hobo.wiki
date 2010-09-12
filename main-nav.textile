@@ -15,4 +15,4 @@ example &lt;main-nav&gt; tag generated in app/views/taglibs/auto/rapid/pages.dry
 </code>
 </pre>
 
-You can override this in applicaction.dryml to create a custom navigation control for your app
+You can override this in app/views/taglibs/applicaction.dryml to create a custom navigation control for your app

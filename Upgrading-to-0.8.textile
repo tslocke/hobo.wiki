@@ -33,3 +33,21 @@ So if you have things like
 @<def tag="collection" for="Product">...@
 
 You need to remove that and instead put the markup directly where it's being used, or define your own tag with it's own distinct name.
+
+h2. Collection actions are gone, replaced by "owner actions"
+
+Say you have a Post that @has_many :comments@. In 0.7.5 Hobo would give you pages at
+
+@/posts/123/comments@ and @/posts/123/comments/new@
+
+They would go to the methods @comments@ and @new_comment on @PostsController@.
+
+Those pages and actions will be gone.
+
+In Hobo 0.8 you need to add a declaration to @CommentsController@:
+
+@auto_actions_for :post, [:index, :new, :create]@
+
+Those will be at the same URLs as above, but routed to @index_for_post@, @new_for_post@ and @create_for_post@ on the comments controller.
+
+See the agility tutorial for some examples.

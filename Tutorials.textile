@@ -1,0 +1,7 @@
+(Updated 10/13/2008)
+The current best tutorial is the Agility Tutorial which works with Hobo ~0.8
+*"Agility Tutorial":http://hobocentral.net/agility-tutorial*
+
+Past tutorials which may not work with current Hobo are:
+
+*"Try It create an app in two minutes":http://hobocentral.net/two-minutes

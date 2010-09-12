@@ -1,10 +1,10 @@
 h2.TABLE
 params:
-    * thead
-    * #{scope.field_name}-heading
-    * tr
-    * #{this_field.to_s.sub('?', '').gsub('.', '-')}-view
-    * controls
-    * edit-link
-    * delete-button
-    * tfoot
+* thead
+* #{scope.field_name}-heading
+* tr
+* #{this_field.to_s.sub('?', '').gsub('.', '-')}-view
+* controls
+* edit-link
+* delete-button
+* tfoot

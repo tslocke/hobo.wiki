@@ -2,3 +2,4 @@
 * [[table-plus]] 
 * [[index-page]]
 * [[show-page]]
+* [[edit-page]]

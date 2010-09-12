@@ -173,11 +173,9 @@ The state should remain :inactive during creation and the user gets a new key
 
 <pre>
 <code>
-...
     create :anybody, :signup, 
            :params => [:username, :email_address, :password, :password_confirmation],
            :become => :inactive, :if => proc {|_, u| u.guest?}, :new_key => true
-...
 </code>
 </pre>
 
@@ -185,13 +183,11 @@ A code block is added to create to get it to email the new user an activation li
 
 <pre>
 <code>
-...
     create :anybody, :signup, 
            :params => [:username, :email_address, :password, :password_confirmation],
            :become => :inactive, :if => proc {|_, u| u.guest?}, :new_key => true do
       UserMailer.deliver_activation(self, lifecycle.key)
     end
- ...
 </code>
 </pre>
 
@@ -199,9 +195,7 @@ Then a transition from :inactive to :active which requires a valid key
 
 <pre>
 <code>
-...
     transition :with_key, :activate, { :inactive => :active } 
-...
 </code>
 </pre>
 
@@ -209,7 +203,6 @@ To get the activation email sent to the user, in the UserMailer model add an act
 
 <pre>
 <code>
-...
   def activation(user, key)
     host = Hobo::Controller.request_host
     app_name = Hobo::Controller.app_name || host
@@ -220,7 +213,6 @@ To get the activation email sent to the user, in the UserMailer model add an act
     @sent_on    = Time.now
     @headers    = {}
   end    
-...
 </code>
 </pre>
 

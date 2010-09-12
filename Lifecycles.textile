@@ -52,7 +52,7 @@ then change the state for the create call
 </code>
 </pre>
 
-add some code to get it to email the user
+add some code to get it to email the user and save the activation key
 
 <pre>
 <code>
@@ -60,8 +60,12 @@ add some code to get it to email the user
     create :anybody, :signup, 
            :params => [:username, :email_address, :password, :password_confirmation],
            :become => :inactive, :if => proc {|_, u| u.guest?} do
-       UserMailer.deliver_activation(self, lifecycle.generate_key)
-    end 
+      activation_key = lifecycle.generate_key
+      UserMailer.deliver_activation(self, activation_key)             
+      connection.execute("UPDATE users SET key_timestamp='" 
+         + key_timestamp.to_s[0..key_timestamp.to_s.length-4] + "' WHERE id=" + id.to_s + ";")
+    end
+
 ...
 </code>
 </pre>

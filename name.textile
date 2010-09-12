@@ -1,12 +1,4 @@
 appears to be polymorphic
-table{border:1px solid black}.
-|_.Attribute|_.Description|_.Default Value|_.Example|
-|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
-
-
-table{border:1px solid black}.
-|_.Parameter|_.Tag|_.Description|_.Default Content|
-|&nbsp;|&lt;&gt;|&nbsp;|&nbsp;|
 
 &lt;name&gt; tag defined in rapid.dryml 
 <pre>

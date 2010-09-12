@@ -1,6 +1,6 @@
 From Try It tutorial - for more complete instruction *"click here":http://hobocentral.net/two-minutes/* 
 <br/>
-
+Ruby needs to be installed first.  If you are on windows download ruby186-26.exe from "the ruby website":http://www.ruby-lang.org/en/downloads/ and execute it.  It will install both the ruby and gem commands
 <pre>
 <code>
      gem update --system

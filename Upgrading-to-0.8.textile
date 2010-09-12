@@ -40,7 +40,7 @@ Say you have a Post that @has_many :comments@. In 0.7.5 Hobo would give you page
 
 @/posts/123/comments@ and @/posts/123/comments/new@
 
-They would go to the methods @comments@ and @new_comment on @PostsController@.
+They would go to the methods @comments@ and @new_comment@ on @PostsController@.
 
 Those pages and actions will be gone.
 

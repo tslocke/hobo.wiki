@@ -14,3 +14,29 @@ If the model is going to have views it needs a controller and you can create bot
 ruby script/generate hobo_model_resource <model_name>
 </code>
 </pre>
+
+This creates a bunch of stuff
+
+<pre>
+<code>
+D:\workspace\TryHobo>ruby script\generate hobo_model_resource my_model
+      exists  app/models/
+      exists  app/controllers/
+      exists  app/helpers/
+      create  app/views/my_models
+      exists  test/functional/
+      exists  test/unit/
+  dependency  hobo_model
+      exists    app/models/
+      exists    test/unit/
+      exists    test/fixtures/
+      create    app/models/my_model.rb
+      create    test/unit/my_model_test.rb
+      create    test/fixtures/my_models.yml
+      create  app/controllers/my_models_controller.rb
+      create  test/functional/my_models_controller_test.rb
+      create  app/helpers/my_models_helper.rb
+
+D:\workspace\TryHobo>
+</code>
+</pre>

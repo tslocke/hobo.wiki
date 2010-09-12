@@ -1,0 +1,33 @@
+table{border:1px solid black}.
+|_.Attribute|_.Description|_.Default Value|_.Example|
+|tag|&nbsp;|scope.in_form ? "input" : "view"|&nbsp;|
+
+table{border:1px solid black}.
+|_.Parameter|_.Tag|_.Description|_.Default Content|
+|item-label|&lt;item-label&gt;|&nbsp;|&nbsp;|
+|label|&lt;do&gt;|&nbsp;|&nbsp;|
+|[fieldname]-view|&lt;item-value&gt;|&nbsp;|&nbsp;|
+|view|&lt;do&gt;|&nbsp;|&nbsp;|
+|[fieldname]-tag|&lt;call-tag&gt;|&nbsp;|&nbsp;|
+
+&lt;field-list&gt; tag defined in rapid.dryml 
+<pre>
+<code>
+<def tag="field-list" attrs="tag">
+  <% tag ||= scope.in_form ? "input" : "view" %>
+  <labelled-item-list merge-attrs="&attributes - attrs_for(:with_fields)">
+    <with-fields merge-attrs="&attributes & attrs_for(:with_fields)">
+      <labelled-item unless="&tag == 'input' && !can_edit?">
+        <item-label param="#{this_field.to_s.sub('?', '')}-label">
+          <do param="label"><%= this_field.to_s.titleize %></do>
+        </item-label>
+        <item-value param="#{this_field.to_s.sub('?', '')}-view">
+          <do param="view"><call-tag tag="&tag" param="#{this_field.to_s.sub('?', '')}-tag"/></do>
+        </item-value>
+      </labelled-item>
+    </with-fields>
+  </labelled-item-list>
+</def>
+
+</code>
+</pre>

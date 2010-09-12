@@ -1,6 +1,7 @@
-Hobo automatically generates views but as apps get more complex the developers will need to customize the views.  This attempts to explain how DRYML works.
+Hobo automatically generates views but as apps get more complex the developers will need to customize the views.  This is an attempt to explain how DRYML works.
 
 Types of views:
+
 *show.dryml
 *index.dryml
 *edit.dryml

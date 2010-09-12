@@ -75,8 +75,6 @@ add the transition from inactive to active
 <pre>
 <code>
 ...
-      UserMailer.deliver_activation(self, activation_key)             
-      connection.execute("UPDATE users SET key_timestamp='" 
          + key_timestamp.to_s[0..key_timestamp.to_s.length-4] + "' WHERE id=" + id.to_s + ";")
     end
 

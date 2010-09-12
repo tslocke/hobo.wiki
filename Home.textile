@@ -16,11 +16,9 @@ New Documentation:
 
 Existing Documentation:
 
-* [[About]]
 * [[Tutorials]]
 * [[Installation]]
 * [[DRYML]]
 * [[Models]]
-* [[Security/Permissions]]
 * [[Ajax]]
 * [[Uploading]] with *"attachment_fu":http://svn.techno-weenie.net/projects/plugins/attachment_fu/README*

@@ -1,6 +1,7 @@
 * [[account-nav]]
 * [[ajax-progress]]
 * [[card]]
+* [[collection]]
 * [[do]] and alias &lt;with&gt;
 * [[edit-page]]
 * [[field-list]]

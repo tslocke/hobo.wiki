@@ -1,6 +1,6 @@
-
 What if you want to upload a file to your app?  You can use the  *"attachment_fu":http://svn.techno-weenie.net/projects/plugins/attachment_fu/README* plugin 
 
+The model code needs filename and size (and other fields, look at techno-weenie to see what attachment_fu supports)
 <pre>
 <code>
   fields do
@@ -16,7 +16,7 @@ What if you want to upload a file to your app?  You can use the  *"attachment_fu
   validates_as_attachment
 </code>
 </pre>
-The attachment_fu plugin needs to be in the plugin directory under vendor
+Where to put the attachment_fu plugin?
 <pre>
 <code>
 D:\workspace\Agility\vendor\plugins>dir

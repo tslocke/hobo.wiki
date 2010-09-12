@@ -36,7 +36,7 @@ But what if you want a partial update on the page to make the hidden project dis
 	 <section if="&(not (@new_projects.nil? or @new_projects.length==0))">
 	  <h1>New Projects</h1>			  
 
-      <table-plus with="&@new_projects" fields="this,activity_type,abs_proj,shop,dept,cat_manager,done_by">  	
+      <table-plus with="&@new_projects" fields="this,activity_type,done_by">  	
         <header: replace/>
 		
         <controls:>
@@ -98,8 +98,7 @@ _userproject.dryml
 <pre>
 <code>
 <% 
-  @new_projects = userproject[0]
-  @selected_projects = userproject[1]
+  @new_projects = userproject
 %>
 
        <user-projects/>

@@ -66,7 +66,7 @@ The parameters that create accepts are:
 * <b>:params</b> - a list of form fields whose values will be assigned to the object's attributes (other fields are ignored)
 * <b>:become</b> - the state that the object will be put in 
 * <b>:new_key</b> - if true, it will generate a new activation key and store it in a model field
-* <b>:if</b> - a condition that must be met before the action can be run; given either as a block { |model_object, current_user| ... }, or as a method name (:method_name, called as <code>@model_object.method_name(current_user)</code>)
+* <b>:if</b> - a condition that must be met before the action can be run; given either as a block { |model_object| ... }, or as a method name (:method_name, called as <code>@model_object.method_name(current_user)</code>)
 * if a block is given, it will be executed on the object after the action is completed
 
 <pre>

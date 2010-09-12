@@ -1,0 +1,65 @@
+page is used by and wraps the content of the &lt;index-pageg&gt; &lt;show-page&gt;  &lt;edit-page&gt;  and &lt;new-page&gt; 
+table{border:1px solid black}.
+|_.Attribute|_.Description|_.Default Value|_.Example|
+|title|&nbsp;|&nbsp;|&nbsp;|
+|full-title|&nbsp;|&nbsp;|&nbsp;|
+
+table{border:1px solid black}.
+|_.Parameter|_.Tag|_.Description|_.Default Content|
+|head|&nbsp;|&nbsp;|&nbsp;|
+|title|&nbsp;|&nbsp;|&nbsp;|
+|stylesheets|&lt;do&gt;|&nbsp;|&nbsp;|
+|scripts|&lt;do&gt;|&nbsp;|&nbsp;|
+|javascript|&lt;javascript&gt;|&nbsp;|&nbsp;|
+|body|&lt;body&gt;|&nbsp;|&nbsp;|
+|fix-ie6|&lt;if-ie&gt;|&nbsp;|&nbsp;|
+|ajax-progress|&lt;ajax-progress&gt;|&nbsp;|&nbsp;|
+|header|&lt;&gt;|&nbsp;|&nbsp;|
+|app-name|&lt;h1&gt;|&nbsp;|&nbsp;|
+|live-search|&lt;live-search&gt;|&nbsp;|&nbsp;|
+|account-nav|&lt;account-nav&gt;|&nbsp;|&nbsp;|
+|main-nav|&lt;main-nav&gt;|&nbsp;|&nbsp;|
+|content|&lt;section&gt;|&nbsp;|&nbsp;|
+|page-footer|&lt;footer&gt;|&nbsp;|&nbsp;|
+|page-scripts|&lt;page-scripts&gt;|&nbsp;|&nbsp;|
+
+Base &lt;page&gt; tag defined in rapid_pages.dryml
+<pre>
+<code>
+<def tag="page" attrs="title, full-title">
+  <% full_title ||= "#{title} : #{app_name}" %>
+  <html merge-attrs>
+    <head param>
+      <title param><%= strip_tags full_title %></title>
+      <do param="stylesheets">
+        <stylesheet name="reset"/>
+        <stylesheet name="hobo-rapid"/>
+        <theme-stylesheet/>
+        <stylesheet name="application"/>
+      </do>
+
+      <do param="scripts">
+        <javascript param name="prototype, effects, dragdrop, controls, lowpro, hobo-rapid, application"/>
+        <if-ie version="lt IE 7" param="fix-ie6"><javascript name="IE7"/></if-ie>
+      </do>
+    </head>
+
+    <body param>
+      <set-scoped flash-rendered="&false">
+        <ajax-progress param/>
+        <header class="page-header" param>
+          <h1 param="app-name"><a href="#{base_url}/"><app-name/></a></h1>
+          <live-search param if="&defined_route? :site_search"/>
+          <account-nav if="&login_url(Hobo::User.default_user_model)" param/>
+          <main-nav param/>
+        </header>
+        <section with-flash-messages param="content"/>
+        <footer class="page-footer" param/>
+        <page-scripts param/>
+      </set-scoped>
+    </body>
+  </html>
+</def>
+
+</code>
+</pre>

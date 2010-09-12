@@ -1,2 +1,2 @@
 * [[GEM]] - Standard installation method using ruby gems
-* [[GIT]] - Edge hobo - not for the faint at heart
+* [[GIT]]  -  Edge hobo - for those that need the latest and greatest but are less worried about stability

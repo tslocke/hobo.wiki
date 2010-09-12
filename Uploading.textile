@@ -79,3 +79,17 @@ Rails::Initializer.run do |config|
 ...
 </code>
 </pre>
+
+How about some view code? <project>/app/view/import_project/new.dryml
+<pre>
+<code>
+<%= error_messages_for :import_project %>
+
+<new-page>
+  <form: enctype="multipart/form-data">
+    <label>Choose File</label>
+    <input type="file" name="#{param_name_for this, :uploaded_data}"/>
+    <submit label="Upload File"/>
+  </form:>
+</new-page></code>
+</pre>

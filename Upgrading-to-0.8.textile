@@ -2,10 +2,12 @@ This page provides a place to collect all the issues people are hitting with upg
 
 You need to run some generators again. Be careful not to overwrite your code! The ‘d’ option to see the differences is useful. You might want (with the user model in particular) to just create a new blank Hobo app with the hobo command and compare the files manually. Run these generators:
 
-@./script/generate hobo@
-@./script/generate hobo_rapid@
-@./script/generate hobo_user_model@
-@./script/generate hobo_front_controller@
+<pre><code>
+./script/generate hobo
+./script/generate hobo_rapid
+./script/generate hobo_user_model
+./script/generate hobo_front_controller
+</code></pre>
 
 h2. The @<page>@ tag
 

@@ -1,4 +1,4 @@
-appears to be polymorphic
+polymorphic
 
 &lt;name&gt; tag defined in rapid.dryml 
 <pre>

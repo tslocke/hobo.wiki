@@ -150,20 +150,66 @@ What if you want to upload a file to your app?  You can use the  *"attachment_fu
   validates_as_attachment
 </code>
 </pre>
-
+The attachment_fu plugin needs to be in the plugin directory under vendor
 <pre>
 <code>
 D:\workspace\Agility\vendor\plugins>dir
- Volume in drive D is DATA
- Volume Serial Number is 1440-4E18
-
  Directory of D:\workspace\Agility\vendor\plugins
 
 10/06/2008  04:05 PM    <DIR>          attachment_fu
 10/06/2008  03:20 PM    <DIR>          hobo
-               0 File(s)              0 bytes
-               4 Dir(s)  176,363,552,768 bytes free
+</code>
+</pre>
 
-D:\workspace\Agility\vendor\plugins>
+In order to get it to work you will probably need to do this:
+
+create a file <hobo_app>/lib/attachment_fu_patch.rb
+
+<pre>
+<code>
+require 'tempfile'
+
+class Tempfile
+  def size
+    if @tmpfile
+      @tmpfile.fsync # added this line
+      @tmpfile.flush
+      @tmpfile.stat.size
+    else
+      0
+    end
+  end
+end
+</code>
+</pre>
+
+And this needs to be added to: <hobo-app>/config/environment.rb
+
+<pre>
+<code>
+require 'lib/attachment_fu_patch.rb'
+</code>
+</pre>
+
+I put it here
+
+<pre>
+<code>
+# Be sure to restart your server when you modify this file
+
+# Uncomment below to force Rails into production mode when
+# you don't control web/app server and can't set it the proper way
+# ENV['RAILS_ENV'] ||= 'production'
+
+# Specifies gem version of Rails to use when vendor/rails is not present
+RAILS_GEM_VERSION = '2.1.0' unless defined? RAILS_GEM_VERSION
+
+# Bootstrap the Rails environment, frameworks, and default configuration
+require File.join(File.dirname(__FILE__), 'boot')
+
+require 'lib/attachment_fu_patch.rb'
+
+Rails::Initializer.run do |config|
+...
 </code>
 </pre>

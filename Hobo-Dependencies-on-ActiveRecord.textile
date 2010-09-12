@@ -1,7 +1,7 @@
 Just opening up a wiki page to track dependencies that Hobo and Rapid make on Active Record.
 
 <b>rapid_helper.rb (line143)</b>
-
+<pre><code>
   def standard_fields(model, include_timestamps=false)
     fields = model.attr_order.*.to_s & model.content_columns.*.name
     raise fields.to_s
@@ -9,5 +9,5 @@ Just opening up a wiki page to track dependencies that Hobo and Rapid make on Ac
     fields.reject! { |f| model.never_show? f }
     fields
   end
-
+</pre></code>
 The model.content_columns is a call to an ActiveRecord method.

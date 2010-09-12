@@ -1,0 +1,17 @@
+table{border:1px solid black}.
+|_.Attribute|_.Description|_.Default Value|_.Example|
+|fields|attributes to put in columns|nil|fields="name,created_at"|
+|field-tag|DRYML for each cell|"&lt;view&gt;":http://github.com/tablatom/hobo/wikis/view |field-tag="a"|
+|empty|table contains no data|nil|empty="true"|
+
+table{border:1px solid black}.
+|_.Parameter|_.Tag|_.Description|_.Default Content|
+|thead|&lt;thead&gt;|table head|field-heading-row param|
+|field-heading-row|&lt;tr&gt;|custom heading row|#{scope.field_name}-heading param|
+|#{scope.field_name}-heading|&lt;th&gt;|custom heading cell|scope.field_name.titleize|
+|tr|&lt;tr&gt;|?|nil|
+|#{this_field.to_s.sub('?', '').gsub('.', '-')}-view|&lt;td&gt;|cell data|&lt;&field-tag&gt;|
+|controls||||
+|edit-link||||
+|delete-button||||
+|tfoot||||

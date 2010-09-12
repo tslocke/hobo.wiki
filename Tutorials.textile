@@ -1,8 +1,9 @@
 <small>(Updated 10/13/2008)</small><br/>
 
-*"Agility Tutorial":http://hobocentral.net/agility-tutorial* the current best tutorial is the Agility Tutorial which works with Hobo ~0.8
+*"Agility Tutorial":http://hobocentral.net/agility-tutorial* the current best tutorial is the Agility Tutorial which works with Hobo 0.8
 
 h2. Past tutorials which may not work with current Hobo
 
 <br/>
 *"Try It":http://hobocentral.net/two-minutes* create an app in two minutes
+*"POD Tutorial":http://hobocentral.net/pod-tutorial* not updated for Hobo 0.8

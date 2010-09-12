@@ -1,6 +1,6 @@
 *"Agility Tutorial":http://hobocentral.net/agility-tutorial* the current best tutorial is the Agility Tutorial which works with Hobo 0.8
 <br/>*"Try It":http://hobocentral.net/two-minutes* create an app in two minutes
-<br/>*"How to download the git version of cookbook":http://groups.google.com/group/hobousers/browse_thread/thread/a013116f04e29898?hl=en*(from the hobo users google group)
+<br/>*"How to download the git version of cookbook":http://groups.google.com/group/hobousers/browse_thread/thread/a013116f04e29898?hl=en*  (from the hobo users google group)
 h2. Past tutorials which may not work with current Hobo
 
 <br/>*"POD Tutorial":http://hobocentral.net/pod-tutorial* not updated for Hobo 0.8

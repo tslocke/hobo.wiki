@@ -61,7 +61,7 @@ D:\workspace\TryHobo\app\models>
 </code>
 </pre>
 
-Lets look at my_model.rb
+Let us look at my_model.rb
 
 <pre>
 <code>

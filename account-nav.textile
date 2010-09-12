@@ -6,11 +6,11 @@ table{border:1px solid black}.
 table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|
 |ul|&lt;ul&gt;|&nbsp;|&nbsp;|
-|logged-in-as|&lt;li&gt;|&nbsp;|<a to="&current_user">Logged in as <name/></a>|
-|account|&lt;li&gt;|&nbsp;|<a action="account">Account</a>|
-|log-out|&lt;li&gt;|&nbsp;|<a href="&logout_url">Log out</a>|
-|log-in|&lt;li&gt;|&nbsp;|<a href="&login_url(user)">Log in</a>|
-|sign-up|&lt;li&gt;|&nbsp;|<a href="&signup_url(user)">Sign up</a>|
+|logged-in-as|&lt;li&gt;|&nbsp;|&lt;a to="&current_user"&gt;Logged in as &lt;name/&gt;&lt;/a&gt;|
+|account|&lt;li&gt;|&nbsp;|&lt;a action="account"&gt;Account&lt;/a&gt;|
+|log-out|&lt;li&gt;|&nbsp;|&lt;a href="&logout_url"&gt;Log out&lt;/a&gt;|
+|log-in|&lt;li&gt;|&nbsp;|&lt;a href="&login_url(user)"&gt;Log in&lt;/a&gt;|
+|sign-up|&lt;li&gt;|&nbsp;|&lt;a href="&signup_url(user)"&gt;Sign up&lt;/a&gt;|
 
 Base &lt;do&gt; tag defined in core.dryml
 <pre>

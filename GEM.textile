@@ -4,6 +4,7 @@ From Try It tutorial - for more complete instruction *"click here":http://hoboce
 <pre>
 <code>
      gem update --system
+     gem install rails --include-dependencies   
      gem sources -a http://gems.github.com
      gem install hobo
 </code>

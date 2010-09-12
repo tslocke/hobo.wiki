@@ -16,7 +16,7 @@ routes
 </code>
 </pre>
 
-If you are not behind a firewall you can use the faster git:// protocol
+If you are not behind a restrictive firewall you can use the faster git:// protocol
 
 <pre>
 <code>

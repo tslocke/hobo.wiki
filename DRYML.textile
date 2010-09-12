@@ -1,11 +1,11 @@
 Hobo automatically generates views but as apps get more complex the developers will need to customize the views.  This is an attempt to explain how DRYML works.
 
-Types of views: (this example assumes a bird model and controller)
+Types of views: (this example assumes a "project" model and controller)
 
-* show.dryml - Show a single record for example http://localhost:3000/birds/3-swan
-* index.dryml - Index shows all the records - http://localhost:3000/birds
-* edit.dryml - Edit page for editing a single record - http://localhost:3000/birds/3/edit
-* new.dryml - New page for adding a record to a table - http://localhost:3000/bird/1/edit
+* show.dryml - Show a single record for example http://localhost:3000/projects/3-userwiki
+* index.dryml - Index shows all the records - http://localhost:3000/projects
+* edit.dryml - Edit page for editing a single record - http://localhost:3000/projects/3/edit
+* new.dryml - New page for adding a record to a table - http://localhost:3000/projects/1/edit
 * _<partial>.dryml - Partial page for ajax page updates
 
 What do the automatically generated dryml templates look like?
@@ -40,3 +40,26 @@ What do the automatically generated dryml templates look like?
 
 </code>
 </pre>
+
+If you have hobo 0.80 you can see these automatically generate templates in <proj>/app/views/taglibs/auto/rapid
+<pre>
+<code>
+D:\workspace\OnTrack\app\views\taglibs\auto\rapid>dir
+ Volume in drive D is DATA
+ Volume Serial Number is 1440-4E18
+
+ Directory of D:\workspace\Agility\app\views\taglibs\auto\rapid
+
+10/06/2008  04:19 PM    <DIR>          .
+10/06/2008  04:19 PM    <DIR>          ..
+10/13/2008  11:16 AM             1,473 cards.dryml
+10/13/2008  11:16 AM             4,007 forms.dryml
+10/13/2008  11:16 AM            17,757 pages.dryml
+               3 File(s)         23,237 bytes
+               2 Dir(s)  176,363,573,248 bytes free
+
+D:\workspace\Agility\app\views\taglibs\auto\rapid>
+</code>
+</pre>
+
+DRYML makes it easy to override just the parts of the view that you want to.

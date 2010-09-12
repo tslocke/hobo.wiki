@@ -9,3 +9,6 @@ Please add your ideas for features that should be highlighted here.
 * Ajax style editors, input-many, autocompleters 
 * Permissions - how links disappear when you don't have sufficient permissions
 * A "worked example" of DRYML vs. ERB; start with a typical page in ERB and rewrite it in DRYML one piece at a time (ie, layout -> page tag first, change partials to tags, clean up forms, and so on) Not exactly a typical real-world usage, but it would make it easier for current Rails devs to see the radical improvement.
+* Lifecycles, email verification example
+* Viewhints, tweaking forms without overrides
+* Hobo ruby extensions like .* and .try

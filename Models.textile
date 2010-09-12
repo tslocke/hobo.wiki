@@ -122,11 +122,13 @@ Here are some examples of different field definitions
     publish_date :date
     dt      :datetime
     amount  :decimal, :precision => 8, :scale => 2 
+    cycle_length :integer
     timestamps
   end
 </code>
 </pre>
 
-The boolean field will be stored as a tinyint(1) where 0=false and 1=true if using MySQL
-<br/>enum_string lets you define static coded strings, this example will store the values "new", "selected", or "hidden" into a field named "status"
-<br/>the amount field is defined as a fixed decimal number with 6 places before the decimal and 2 places after.
+a boolean field will be stored as a tinyint(1) where 0=false and 1=true if using MySQL
+<br/><br/>enum_string lets you define static coded strings, this example will store the values "new", "selected", or "hidden" into a field named "status"
+<br/><br/>the amount field is defined as a fixed decimal number with 6 places before the decimal and 2 places after.
+<br/><br/>timestamps declares two :datetime fields updated_at and created_at which are automatically set to the current datetime when adding or updating records

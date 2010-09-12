@@ -7,7 +7,7 @@ table{border:1px solid black}.
 |content|&lt;content&gt;|&nbsp;|&lt;content-header&gt; &lt;content-body&gt;|
 |content-header|&lt;header&gt;|&nbsp; |&lt;heading&gt; &lt;count&gt;|
 |heading|&lt;h2&gt;|page heading|[Model Name]|
-|count|&lt;p&gt;|page heading|"There are [count] [model names]"|
+|count|&lt;p&gt;|page heading|There are [count] [model names]"|
 |content-body|&lt;section&gt;|&nbsp;|&lt;a&gt; &lt;top-page-nav&gt; &lt;collection&gt; &lt;bottom-page-nav&gt;|
 |top-page-nav|&lt;page-nav&gt;|navigation control||
 |bottom-page-nav|&lt;page-nav&gt;|navigation control||

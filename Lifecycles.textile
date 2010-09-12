@@ -7,7 +7,7 @@ Lifecycles are declared in the model class inside a block:
 <pre>
 <code>
 lifecycle do
-...
+  ...
 end
 </code>
 </pre>
@@ -33,8 +33,8 @@ The code inside the given block will be executed on the object after it complete
 <pre>
 <code>
 initial_state :inactive { ... }
-</pre>
 </code>
+</pre>
 
 Defines a state, indicating that after the object is created, it should be set to this state.
 
@@ -57,16 +57,16 @@ Defines a creator action, that is, an action which creates the model object. Dec
 The parameters that create accepts are:
 
 * first parameter - tells who can run the action:
-** :anybody - anyone can (even guest users); in the case of the user signup action, we obviously want guest users to be able to sign up
-** :nobody - no one can call it directly, and the controller actions will not be created; this action will be called only manually in your code, like this: <code>@object.lifecycle.signup(:nobody)</code>
-** :self - can only be called if self == current_user (only makes sense in User model)
+** <b>:anybody</b> - anyone can (even guest users); in the case of the user signup action, we obviously want guest users to be able to sign up
+** <b>:nobody</b> - no one can call it directly, and the controller actions will not be created; this action will be called only manually in your code, like this: <code>@object.lifecycle.signup(:nobody)</code>
+** <b>:self</b> - can only be called if self == current_user (only makes sense in User model)
 ** name of a relationship (e.g. :owner) - can be called if current user is assigned to that field (current_user == self.owner); if the field is empty, then current_user is assigned to it during the action
 ** [:owner, :admin, ...] - as above, but gives several possibilities
 * second parameter - name of the action
-* :params - a list of form fields whose values will be assigned to the object's attributes (other fields are ignored)
-* :become - the state that the object will be put in (unnecessary if you have defined initial_state)
-* :new_key - if true, it will generate a new activation key and store it in a model field
-* :if - a condition that must be met before the action can be run; given either as a block { |model_object, current_user| ... }, or as a method name (:method_name, called as <code>@model_object.method_name(current_user)</code>)
+* <b>:params</b> - a list of form fields whose values will be assigned to the object's attributes (other fields are ignored)
+* <b>:become</b> - the state that the object will be put in (unnecessary if you have defined initial_state)
+* <b>:new_key</b> - if true, it will generate a new activation key and store it in a model field
+* <b>:if</b> - a condition that must be met before the action can be run; given either as a block { |model_object, current_user| ... }, or as a method name (:method_name, called as <code>@model_object.method_name(current_user)</code>)
 * if a block is given, it will be executed on the object after the action is completed
 
 <pre>
@@ -84,9 +84,9 @@ Defines a transition action, i.e. an action that switches the model object from 
 
 Parameters to transition definition are:
 
-* two first parameters - just like in create, except the "who" parameter can take one additional option: :with_key, which means that anyone can call it as long as they provide a valid activation key in a URL parameter
+* two first parameters - just like in create, except the "who" parameter can take one additional option: <b>:with_key</b>, which means that anyone can call it as long as they provide a valid activation key in a URL parameter
 * third parameter - defines the state before and after the transition; either {:from_state => :to_state}, or {[list of possible entry states] => :target_state}
-* :update - like :params in create
+* <b>:update</b> - like :params in create
 * :new_key, :if, block - like in create
 
 <pre>

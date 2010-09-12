@@ -2,7 +2,7 @@ table{border:1px solid black}.
 |_.Attribute|_.Description|_.Default Value|_.Example|
 |empty|show footer if body is blank|not to show footer when blank|&nbsp;|
 
-*lt;footer*gt; tag rapid_document_tags.dryml 
+&lt;footer&gt; tag rapid_document_tags.dryml 
 <pre>
 <code>
 <def tag="footer" attrs="empty">

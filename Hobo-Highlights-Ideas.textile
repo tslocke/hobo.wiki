@@ -2,6 +2,7 @@ An idea has come up to have a "Hobo Highlights" page on hobocentral.net somewher
 
 Please add your ideas for features that should be highlighted here.
 
+* Upload an image file and display on the current page after upload
 * Dryml parameter replacement/addition/removal 
 * Tag creation, extension of rapid tags, polymorphic tags 
 * Hobo fields and migrations

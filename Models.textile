@@ -115,16 +115,16 @@ Here are some examples of different field definitions
 <pre>
 <code>
   fields do
-    name :string
+    name            :string
     required_string :string, :required
-    unique_string :string, :unique
-    in_use   :boolean, :default => false
-    status   enum_string(:new, :selected, :hidden), :default => :new    
-    comments :text, :limit=>2000
-    publish_date :date
-    dt      :datetime
-    amount  :decimal, :precision => 8, :scale => 2 
-    cycle_length :integer
+    unique_string   :string, :unique
+    in_use          :boolean, :default => false
+    status          enum_string(:new, :selected, :hidden), :default => :new    
+    comments        :text, :limit=>2000
+    publish_date    :date
+    dt              :datetime
+    amount          :decimal, :precision => 8, :scale => 2 
+    cycle_length    :integer
     timestamps
   end
 </code>

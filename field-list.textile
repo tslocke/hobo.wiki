@@ -5,7 +5,7 @@ table{border:1px solid black}.
 table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|
 |item-label|&lt;item-label&gt;|&nbsp;|&lt;label&gt;|
-|label|&lt;do&gt;|&nbsp;|&lt;%=this_field.to_s.titleize%&gt;|
+|label|&lt;do&gt;|&nbsp;|&lt;%= this_field.to_s.titleize %&gt;|
 |[fieldname]-view|&lt;item-value&gt;|&nbsp;|&nbsp;|
 |view|&lt;do&gt;|&nbsp;|&nbsp;|
 |[fieldname]-tag|&lt;call-tag&gt;|&nbsp;|&nbsp;|

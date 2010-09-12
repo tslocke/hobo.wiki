@@ -1,1 +1,2 @@
 [[table tag]]
+[[table-plus tag]]

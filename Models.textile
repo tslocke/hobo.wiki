@@ -124,5 +124,5 @@ Here are some examples of different field definitions
 </code>
 </pre>
 
-The boolean field will be stored as a tinyint(1) where 0=false and 1=true if using MySQL
-enum_string lets you define static coded strings, this example will store the values "new", "selected", or "hidden" into a field named "status"
+ * The boolean field will be stored as a tinyint(1) where 0=false and 1=true if using MySQL
+ * enum_string lets you define static coded strings, this example will store the values "new", "selected", or "hidden" into a field named "status"

@@ -1,4 +1,4 @@
-<small>(Updated 10/13/2008)<small><br/>
+<small>(Updated 10/13/2008)</small><br/>
 The current best tutorial is the Agility Tutorial which works with Hobo ~0.8
 *"Agility Tutorial":http://hobocentral.net/agility-tutorial*
 

@@ -2,7 +2,7 @@ From Try It tutorial - for more complete instruction *"click here":http://hoboce
 <br/>
 
 <code>
- gem update --system 
- gem sources -a http://gems.github.com
- gem install hobo
+ gem update --system ;
+ gem sources -a http://gems.github.com;
+ gem install hobo;
 </code>

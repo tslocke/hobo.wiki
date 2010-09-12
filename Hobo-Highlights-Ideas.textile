@@ -15,3 +15,4 @@ Please add your ideas for features that should be highlighted here.
 * Collections and cards
 * Table plus, actually all the rapid plus tags
 * Navigation menus
+* Drag and drop selection example with search to filter when using a long list of items.

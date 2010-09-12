@@ -5,7 +5,7 @@ table{border:1px solid black}.
 
 table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|
-|ul|&lt;ul&gt;|&nbsp;|&nbsp;|
+|ul|&lt;ul&gt;|&nbsp;|all the following &lt;li&gt;'s|
 |logged-in-as|&lt;li&gt;|&nbsp;|&lt;a to="&current_user"&gt;Logged in as &lt;name/&gt;&lt;/a&gt;|
 |account|&lt;li&gt;|&nbsp;|&lt;a action="account"&gt;Account&lt;/a&gt;|
 |log-out|&lt;li&gt;|&nbsp;|&lt;a href="&logout_url"&gt;Log out&lt;/a&gt;|

@@ -1,4 +1,4 @@
-polymorphic
+polymorphic &lt;name for="[object]"&gt;
 
 &lt;name&gt; tag defined in rapid.dryml 
 <pre>

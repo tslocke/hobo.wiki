@@ -1,3 +1,5 @@
+This page provides a place to collect all the issues people are hitting with upgrading their apps to Hobo 0.8. Feel free to add you own tips, but remember that you'll confuse people if the issue was in fact peculiar to yourself! If you're unsure, try posting on the Hobo Users forum first.
+
 h2. The @<page>@ tag
 
 @<page>@ has been greatly simplified. There's now only one parameter for the main content section - @<content:>@

@@ -1,3 +1,9 @@
+.h2 Upgrading to Hobo 0.8
+
+Please see [[upgrading to 0.8]] for the latest low-down on things you'll need to watch out for when upgrading.
+
+---
+
 I've found a *"screencast":http://screencasts.hobocentral.net/hobo-pod-screencast.mov* about Hobo, which I weren't able to find on the homepage, because it is <u>outdated</u> (but still interesting). *"Here":http://screencasts.hobocentral.net/pod-tabla.mov* is another old one.
 
 Feel free to "add":http://github.com/tablatom/hobo/wikis/home/edit more documentation, if you know any floating around.

@@ -9,7 +9,7 @@ table{border:1px solid black}.
 |content-header|&lt;header&gt;|&nbsp; |&lt;heading&gt; &lt;delete-button&gt;|
 |heading|&lt;h2&gt;|page heading|&lt;name&gt;|
 |delete-button|&lt;a&gt;|edit link|"Remove This [Model Name]"|
-|content-body|"&lt;section&gt;":http://github.com/tablatom/hobo/wikis/section |&nbsp;|&lt;form&gt;|
+|content-body|"&lt;section&gt;":http://github.com/tablatom/hobo/wikis/section |&nbsp;|"&lt;form&gt;":http://github.com/tablatom/hobo/wikis/form |
 |form|"&lt;form&gt;":http://github.com/tablatom/hobo/wikis/form |edit form||
 
 

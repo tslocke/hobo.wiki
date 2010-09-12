@@ -37,6 +37,26 @@ D:\workspace\TryHobo>ruby script\generate hobo_model_resource my_model
       create  test/functional/my_models_controller_test.rb
       create  app/helpers/my_models_helper.rb
 
-D:\workspace\TryHobo>
+D:\workspace\TryHobo>cd app
+
+D:\workspace\TryHobo\app>cd models
+
+D:\workspace\TryHobo\app\models>dir
+ Volume in drive D is DATA
+ Volume Serial Number is 1440-4E18
+
+ Directory of D:\workspace\TryHobo\app\models
+
+10/13/2008  03:02 PM    <DIR>          .
+10/13/2008  03:02 PM    <DIR>          ..
+10/09/2008  02:30 PM               202 guest.rb
+10/13/2008  03:02 PM               377 my_model.rb
+10/09/2008  02:45 PM               444 project.rb
+10/09/2008  02:46 PM             1,712 user.rb
+10/09/2008  02:30 PM               440 user_mailer.rb
+               6 File(s)          3,668 bytes
+               2 Dir(s)  176,363,552,768 bytes free
+
+D:\workspace\TryHobo\app\models>
 </code>
 </pre>

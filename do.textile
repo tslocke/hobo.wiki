@@ -10,5 +10,6 @@ Base &lt;do&gt; tag defined in core.dryml
 <pre>
 <code>
 <def tag="do"><%= parameters.default %></def>
+<def tag="with" alias-of="do"/>
 </code>
 </pre>

@@ -41,7 +41,7 @@ What do the automatically generated dryml templates look like?
 </code>
 </pre>
 
-If you have Hobo 0.80 you can see these automatically generate templates in <proj>/app/views/taglibs/auto/rapid
+If you have Hobo 0.80 you can see these automatically generated templates in <proj>/app/views/taglibs/auto/rapid
 <pre>
 <code>
 D:\workspace\Agility\app\views\taglibs\auto\rapid>dir

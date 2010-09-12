@@ -11,6 +11,7 @@
 * [[javascript]]
 * [[live-search]]
 * [[main-nav]]
+* [[name]]
 * [[new-page]]
 * [[page]]
 * [[page-scripts]]

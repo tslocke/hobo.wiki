@@ -3,10 +3,6 @@ table{border:1px solid black}.
 |empty|&nbsp;|&nbsp;|&nbsp;|
 |with-flash-messages|&nbsp;|&nbsp;|&nbsp;|
 
-table{border:1px solid black}.
-|_.Parameter|_.Tag|_.Description|_.Default Content|
-|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
-
 &lt;section&gt; tag defined in rapid_document_tags.dryml
 <pre>
 <code>

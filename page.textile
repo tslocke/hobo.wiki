@@ -9,19 +9,19 @@ table{border:1px solid black}.
 |head|&lt;head&gt;|&nbsp;|&nbsp;|
 |title|&lt;title&gt;|&nbsp;|&nbsp;|
 |stylesheets|&lt;do&gt;|&nbsp;|&nbsp;|
-|scripts|"&lt;do&gt;":http://github.com/tablatom/hobo/wikis/|&nbsp;|&nbsp;|
-|javascript|&lt;javascript&gt;|&nbsp;|&nbsp;|
+|scripts|"&lt;do&gt;":http://github.com/tablatom/hobo/wikis/do |&nbsp;|&nbsp;|
+|javascript|"&lt;javascript&gt;":http://github.com/tablatom/hobo/wikis/javascript |&nbsp;|&nbsp;|
 |body|&lt;body&gt;|&nbsp;|&nbsp;|
 |fix-ie6|&lt;if-ie&gt;|&nbsp;|&nbsp;|
-|ajax-progress|&lt;ajax-progress&gt;|&nbsp;|&nbsp;|
-|header|&lt;header&gt;|&nbsp;|&nbsp;|
+|ajax-progress|"&lt;ajax-progress&gt;":http://github.com/tablatom/hobo/wikis/ajax-progress |&nbsp;|&nbsp;|
+|header|"&lt;header&gt;":http://github.com/tablatom/hobo/wikis/header |&nbsp;|&nbsp;|
 |app-name|&lt;h1&gt;|&nbsp;|&nbsp;|
-|live-search|&lt;live-search&gt;|&nbsp;|&nbsp;|
-|account-nav|&lt;account-nav&gt;|&nbsp;|&nbsp;|
-|main-nav|&lt;main-nav&gt;|&nbsp;|&nbsp;|
-|content|&lt;section&gt;|&nbsp;|&nbsp;|
-|page-footer|&lt;footer&gt;|&nbsp;|&nbsp;|
-|page-scripts|&lt;page-scripts&gt;|&nbsp;|&nbsp;|
+|live-search|"&lt;live-search&gt;":http://github.com/tablatom/hobo/wikis/live-search |&nbsp;|&nbsp;|
+|account-nav|"&lt;account-nav&gt;":http://github.com/tablatom/hobo/wikis/account-nav |&nbsp;|&nbsp;|
+|main-nav|"&lt;main-nav&gt;":http://github.com/tablatom/hobo/wikis/main-nav |&nbsp;|&nbsp;|
+|content|"&lt;section&gt;":http://github.com/tablatom/hobo/wikis/section |&nbsp;|&nbsp;|
+|page-footer|"&lt;footer&gt;":http://github.com/tablatom/hobo/wikis/footer |&nbsp;|&nbsp;|
+|page-scripts|"&lt;page-scripts&gt;":http://github.com/tablatom/hobo/wikis/page-scripts |&nbsp;|&nbsp;|
 
 Base &lt;page&gt; tag defined in rapid_pages.dryml
 <pre>

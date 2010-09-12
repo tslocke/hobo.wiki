@@ -1,0 +1,6 @@
+Bug Reporting & Enhancement Requests
+
+Please see the "Hobo Lighthouse":http://hobo.lighthouseapp.com/dashboard for issue tracking. You will need to set up an account at Lighthouse before you can post. Before you post a ticket:
+
+    * Please read the Home Page
+    * Imagine yourself as someone else reading the ticket. Have you provided enough info?

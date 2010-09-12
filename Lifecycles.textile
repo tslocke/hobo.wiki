@@ -138,9 +138,9 @@ Lifecycles allow you to set up email account verification.
 
 <i>These instructions will probably change in the future but here is how you can get it working now.</i>
 
-For example email verification on new account signups is done like this:
+For example email verification on new account signups can be done like this:
 
-First we change some things in the default lifecycle code in the user model user.rb
+We will need to change some things in the default lifecycle code in the user model user.rb
 originally it looked like this
 <pre>
 <code>
@@ -163,7 +163,7 @@ originally it looked like this
 </code>
 </pre>
 
-first we change the initial state to :inactive and then we have to add the active state back
+First we change the initial state to :inactive and then we have to add the :active state back
 
 <pre>
 <code>
@@ -176,7 +176,7 @@ first we change the initial state to :inactive and then we have to add the activ
 </code>
 </pre>
 
-then change the state for the create call, and make it generate a new activation key (:new_key)
+After creation we need the state to become :inactive and we need to tell it to create a new key 
 
 <pre>
 <code>
@@ -188,7 +188,7 @@ then change the state for the create call, and make it generate a new activation
 </code>
 </pre>
 
-also, add some code to make it send an email to the user
+Now add a code block to get it to email the new user an activation link.
 
 <pre>
 <code>
@@ -203,7 +203,7 @@ also, add some code to make it send an email to the user
 </code>
 </pre>
 
-add the transition from inactive to active, which requires a valid key
+Add the transition from inactive to active, which requires a valid key
 
 <pre>
 <code>
@@ -213,7 +213,7 @@ add the transition from inactive to active, which requires a valid key
 </code>
 </pre>
 
-Now to get the activation email sent to the user, in the UserMailer model add an activation method
+Now to get the activation email sent to the user, in the UserMailer model add an activation method. 
 
 <pre>
 <code>
@@ -248,7 +248,6 @@ The <%= @app_name %> team.
 </code>
 </pre>
 
-
 Hobo automatically creates activate and do_activate actions for us. So when a user clicks on the link, they will get a page with an "activate" button and no additional fields, and when they click it, the account will be activated. If you want the activation to happen automatically after the user clicks the link, override the activate method so that it calls what do_activate calls:
 
 <pre>
@@ -270,4 +269,6 @@ end
 </code>
 </pre>
 
-Thats all there is to it!
+It should be working now.  
+
+For email delivery to work there needs to be a functioning email delivery system on your server, postfix etc...

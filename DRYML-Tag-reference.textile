@@ -1,4 +1,4 @@
-The "Hobo Cookbook":http://cookbook.hobocentral.net/ has a very nice tag reference.
+The "Hobo Cookbook":http://cookbook.hobocentral.net/ has a more complete and accurate tag reference.
 <br/>
 * [[account-nav]]
 * [[ajax-progress]]

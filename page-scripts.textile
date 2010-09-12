@@ -1,5 +1,4 @@
 include the necessary scripts for hobo
-table{border:1px solid black}.
 
 &lt;page-scripts&gt; tag rapid_document_tags.dryml 
 <pre>

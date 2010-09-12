@@ -4,3 +4,5 @@
 h2. Past tutorials which may not work with current Hobo
 
 <br/>*"POD Tutorial":http://hobocentral.net/pod-tutorial* not updated for Hobo 0.8
+
+<br/>*"How to download the git version of cookbook":http://groups.google.com/group/hobousers/browse_thread/thread/a013116f04e29898?hl=en*

@@ -1,5 +1,6 @@
 <pre>
 <code>
+gem install rails --include-dependencies
 
 rails <appname>
 cd <appname>/vendor/plugins

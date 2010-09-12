@@ -1,6 +1,6 @@
-documentation under construction untested!
-
 Lifecycles allow you to set up email account verification and other state changes
+
+<i>These instructions will probably change in the future but here is how you can get it working now.</i>
 
 For example email verification on new account signups is done like this:
 
@@ -145,3 +145,5 @@ class UsersController < ApplicationController
 end
 </code>
 </pre>
+
+Thats all there is to it!

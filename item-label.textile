@@ -1,0 +1,6 @@
+&lt;item-label&gt; tag defined in rapid_document_tags.dryml 
+<pre>
+<code>
+<def tag="item-label"><th merge-attrs><do param="default"/></th></def>
+</code>
+</pre>

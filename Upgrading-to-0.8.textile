@@ -62,3 +62,45 @@ In Hobo 0.8 you need to add a declaration to @CommentsController@:
 Those will be at the same URLs as above, but routed to @index_for_post@, @new_for_post@ and @create_for_post@ on the comments controller.
 
 See the agility tutorial for some examples.
+
+h2. @:managed => true@ is gone
+
+Rails has this bevhavior by default now - just get rid of this option if you have it
+
+h2. Subsites
+
+If the app has one or more subsites (e.g. admin),
+
+Subsite taglibs have the @_site@ suffix now:
+
+@mv app/views/taglibs/admin.dryml app/views/taglibs/admin_site.dryml@
+
+There is now a taglib that is for the non-subsite parts of your app:
+
+@mv app/views/taglibs/application.dryml app/views/taglibs/front_site.dryml@
+
+application.dryml is the global taglib for tags needed across subsites. 
+
+@touch app/views/taglibs/application.dryml@
+
+Move any tags globally in there.
+
+Note that the new hobo_subsite generator does all this for you - this is just if you have existing subsites
+
+Then...
+
+Add to application.dryml (or front_site.dryml if you have subsites):
+
+@
+<include src="taglibs/auto/rapid/cards"/>
+<include src="taglibs/auto/rapid/pages"/>
+<include src="taglibs/auto/rapid/forms"/>
+@
+
+For each additional sub-site (e.g. admin) include the sub-site specific auto taglibs in the sub-site's shared taglib, e.g. in app/views/taglibs/admin_site.dryml:
+
+@
+<include src="taglibs/auto/admin/rapid/cards"/>
+<include src="taglibs/auto/admin/rapid/pages"/>
+<include src="taglibs/auto/admin/rapid/forms"/>
+@

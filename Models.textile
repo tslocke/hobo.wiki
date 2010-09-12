@@ -116,8 +116,9 @@ Here are some examples of different field definitions
 <code>
   fields do
     name :string
-    in_use :boolean, :default => false
-    status enum_string(:new, :selected, :hidden), :default => :new    
+    in_use    :boolean, :default => false
+    status     enum_string(:new, :selected, :hidden), :default => :new    
+    comments :text, :limit=>2000
     timestamps
   end
 </code>

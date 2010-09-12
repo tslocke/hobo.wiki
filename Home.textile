@@ -13,7 +13,7 @@ Documentation:
 * [[Lifecycles]]
 * [[Tutorials]]
 * [[Installation]]
-* [[DRYML]]
+* [[DRYML_Tag_Reference]]
 * [[Tags]]
 * [[Models]]
 * [[Ajax]]

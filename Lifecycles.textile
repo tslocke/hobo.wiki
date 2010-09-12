@@ -92,16 +92,16 @@ Parameters to transition definition are:
 <pre>
 <code>
 precondition { ... }
-</pre>
 </code>
+</pre>
 
 Precondition block defines conditions that must be satisfied before any creator action may be executed. Commands in the block are executed on the object that is being created (using instance_eval), and it will only be created if the last one returns true.
 
 <pre>
 <code>
 invariant { ... }
-</pre>
 </code>
+</pre>
 
 This is similar to precondition in that it also defines a condition, but this time the condition is verified before any transition or creation action.
 
@@ -125,7 +125,8 @@ And this is how you can use the lifecycle from your code:
 @obj.lifecycle.can_signup?(user, [attributes...])
 @obj.lifecycle.can_activate?(user, [attributes...])
 
-# switch to a state, without calling a transition (it takes into account the invariants and state callback blocks)
+# switch to a state, without calling a transition
+# (it takes into account the invariants and state callback blocks)
 @obj.lifecycle.become :active
 </code>
 </pre>

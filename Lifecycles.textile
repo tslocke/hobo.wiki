@@ -169,7 +169,7 @@ To add the activation step, change the initial state to :inactive and add the :a
 </code>
 </pre>
 
-The state should remain :inactive on signup and it should get a new key 
+The state should remain :inactive during creation and the user gets a new key
 
 <pre>
 <code>

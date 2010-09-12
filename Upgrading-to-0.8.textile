@@ -1,3 +1,11 @@
+h2. The @<page>@ tag
+
+@<page>@ has been greatly simplified. There's now only one parameter for the main content section - @<content:>@
+
+@<page>@ no longer provides @<content-header:>@ and @<content-body:>@ parameters.
+
+However, the standard (now generated) pages do provide both content-header and content-body parameters. Look at the source in app/views/taglibs/auto/rapid/pages.dryml to see what's going on.
+
 h2. Extending tags
 
 Extending existing tags works differently now.

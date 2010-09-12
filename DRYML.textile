@@ -66,7 +66,7 @@ Example: to override the index page for the project controller create an index.d
 <pre>
 <code>
 D:\workspace\Agility\app\views\projects\index.dryml
-or
+or generically
 D:\workspace\Agility\app\views\<model-name>s\index.dryml
 </code>
 </pre>

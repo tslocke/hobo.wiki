@@ -4,10 +4,10 @@ table{border:1px solid black}.
 table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|
 |body|&lt;body&gt;|page body||
-|content|&lt;content&gt;|&nbsp;|content-header content-body|
-|content-header|&lt;header&gt;|&nbsp; |parent-link, heading, edit-link|
+|content|&lt;content&gt;|&nbsp;|&lt;content-header&gt; &lt;content-body&gt;|
+|content-header|&lt;header&gt;|&nbsp; |&lt;parent-link&gt; &lt;heading&gt; &lt;edit-link&gt;|
 |parent-link|&lt;a:[model_name]&gt;|edit link|"[name]"|
 |heading|&lt;h2&gt;|page heading|name|
 |edit-link|&lt;a&gt;|edit link|"Edit My [model name]"|
-|content-body|&lt;section&gt;|&nbsp;|field-list|
+|content-body|&lt;section&gt;|&nbsp;|&lt;field-list&gt;|
 |field-list|&lt;field-list&gt;|model fields||

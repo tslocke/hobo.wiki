@@ -105,4 +105,4 @@ _userproject.dryml
 
 Now when the user clicks the link_to_remote control it will ajax a request to the server and then receive and updated partial page with the hidden record removed.
 
-There is more going on here than I have described so email hit the hobo-users google group if you have questions :)
+There is more going on here than I have described so email the hobo-users google group if you have questions.

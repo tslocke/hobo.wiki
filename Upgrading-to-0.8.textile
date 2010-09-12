@@ -1,1 +1,17 @@
-Hey! You got here quick. We're not ready!
+.h2 Extending tags
+
+Extending existing tags works differently now.
+
+@<def tag="foo" extend-with="baa">@ and @<foo-without-baa>@ are gone and will give you an error
+
+instead use:
+
+@<extend tag="foo">@ and @<old-foo>@
+
+.h2 Polymorphic tags
+
+Polymorphic tags now support a "base definition" which handles the stuff common to all type-specific variations, so e.g. you can do this:
+
+@<def tag="card" for="Product"><card merge> ... </card></def>@
+
+That call to @<card>@ is not an infinite recursive loop - it will give you the basic card structure.

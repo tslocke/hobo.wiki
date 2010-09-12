@@ -17,6 +17,7 @@
 * [[name]]
 * [[new-page]]
 * [[page]]
+* [[page-nav]]
 * [[page-scripts]]
 * [[section]]
 * [[show-page]]

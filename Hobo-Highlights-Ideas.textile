@@ -1,3 +1,7 @@
+An idea has come up to have a "Hobo Highlights" page on hobocentral.net somewhere. The goal is to solve the problem that "I had no idea Hobo could help with that".
+
+Please add your ideas for features that should be highlighted here.
+
 * Dryml parameter replacement/addition/removal 
 * Tag creation, extension of rapid tags, polymorphic tags 
 * Hobo fields and migrations

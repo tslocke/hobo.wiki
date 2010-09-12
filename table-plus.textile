@@ -6,9 +6,9 @@ table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|
 |header|&lt;div&gt;|table header|search form|
 |search-form|&lt;form&gt;|search form|form to search table|
-|#{scope.field_name}-heading|&lt;th&gt;|custom column header|scope.field_name.titleize with links for sorting if sort-columns used|
+|[#{scope.field_name}-heading|&lt;th&gt;|custom column header|scope.field_name.titleize with links for sorting if sort-columns used|
 |#{scope.field_name}-heading-link|&lt;a&gt;|custom column header link|link for sorting if sort-columns used|
-|up-arrow|&lt;do&gt;|arrow appended to column name to indicate sort direction|uarr|
+|up-arrow|"&lt;do&gt;":http://github.com/tablatom/hobo/wikis/do |arrow appended to column name to indicate sort direction|uarr|
 |down-arrow|&lt;do&gt;|arrow appended to column name to indicate sort direction|darr|
-|empty-message|&lt;do&gt;|message displayed in absence of rows|No &lt;collection-name lowercase&gt;|
+|empty-message|"&lt;do&gt;":http://github.com/tablatom/hobo/wikis/do |message displayed in absence of rows|No &lt;collection-name lowercase&gt;|
 |page-nav|&lt;page-nav&gt;|pagination control||

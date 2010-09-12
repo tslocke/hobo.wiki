@@ -36,7 +36,7 @@ rails -d mysql <appname>
 </code>
 </pre>
 
-For those using windows here is a batch file that creates a hobo app. Paste this into a text editor and save as githobo.bat. You will still have to do the gem installs manually though.
+For those using windows here is a batch file that creates a hobo app. Paste this into a text editor and save as githobo.bat. You will still have to do the gem installs manually.
 
 If you put it in \windows\system32 you should be able to execute it from anywhere. Just open a command window and change to the directory where you want your hobo app to reside.
 

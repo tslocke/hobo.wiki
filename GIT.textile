@@ -35,3 +35,70 @@ gem install mysql
 rails -d mysql <appname> 
 </code>
 </pre>
+
+If you are on windows and would like batch file that does all this for you paste this into a text editor and save as githobo.bat
+
+<pre>
+<code>
+::
+:: githobo.bat - windows script to create edge hobo webapp
+::
+
+@IF "x%1"=="x" GOTO echousage
+
+@ECHO.
+@ECHO Creating hobo webapp %1
+
+CALL rails %1 %2 %3 %4 %5 %6 %7 %8 %9
+IF NOT EXIST %1 GOTO :error_rails
+
+cd %1\vendor\plugins
+CALL git clone git://github.com/tablatom/hobo.git
+IF NOT EXIST hobo GOTO :error_hobo1
+GOTO skip_http
+:http_git
+git clone http://github.com/tablatom/hobo.git
+IF NOT EXIST hobo GOTO :error_hobo2
+:skip_http
+
+cd ..\..
+CALL ruby script/generate hobo --add-routes
+CALL ruby script/generate hobo_rapid --import-tags
+CALL ruby script/generate hobo_user_model user
+CALL ruby script/generate hobo_user_controller user
+CALL ruby script/generate hobo_front_controller front --delete-index --add-routes
+cd ..
+
+@ECHO complete.
+@GOTO end
+
+:error_hobo1
+@ECHO WARNING: git:// failed falling back to http://
+@GOTO http_git
+
+:error_hobo2
+@ECHO ERROR: git failed
+@GOTO end
+
+:error_rails
+@ECHO ERROR: rails generator has failed
+@GOTO end
+
+:echousage
+@ECHO.
+@ECHO %0 script automates hobo app creation
+@ECHO    * executes rails generator
+@ECHO    * edge hobo retrieveal using git
+@ECHO    * calls hobo generators
+@ECHO.
+@ECHO usage:
+@ECHO          %0 ^<app_name^> [rails generator options]
+@ECHO.
+@ECHO example:
+@ECHO          %0 agility -d mysql
+@ECHO.
+
+:end 
+@ECHO.
+</code>
+</pre>

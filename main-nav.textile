@@ -1,13 +1,6 @@
-utomatically generated navigation control
-table{border:1px solid black}.
-|_.Attribute|_.Description|_.Default Value|_.Example|
-|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
+automatically generated navigation control
 
-table{border:1px solid black}.
-|_.Parameter|_.Tag|_.Description|_.Default Content|
-|&nbsp;|&lt;&gt;|&nbsp;|&nbsp;|
-
-example *lt;main-nav*gt; tag generated in app/views/taglibs/auto/rapid/pages.dryml if you have hobo 0.8.0
+example &lt;main-nav&gt; tag generated in app/views/taglibs/auto/rapid/pages.dryml if you have hobo 0.8.0
 <pre>
 <code>
 <def tag="main-nav">

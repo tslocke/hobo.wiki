@@ -68,6 +68,21 @@ Example: to override the index page for the project controller create an index.d
 
 <pre>
 <code>
-D:\workspace\Agility\app\views\project\index.dryml
+D:\workspace\Agility\app\views\projects\index.dryml
+or
+D:\workspace\Agility\app\views\<model-name>s\index.dryml
+</code>
+</pre>
+
+When pulling up the index for the entire site no model is specified 
+<pre>
+<code>
+http://localhost:3000/
+</code>
+</pre>
+so the location of custom DRYML templates is placed in a subfolder called front
+<pre>
+<code>
+D:\workspace\Agility\app\views\front\index.dryml
 </code>
 </pre>

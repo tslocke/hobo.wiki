@@ -63,8 +63,6 @@ And then call it from the show.dryml
 <pre>
 <code>
 <show-page>
-  <content-header:>
-  </content-header:>
   <content-body:>
        <user-projects/>
   </content-body:>

@@ -14,7 +14,7 @@ table{border:1px solid black}.
 |body|&lt;body&gt;|&nbsp;|&nbsp;|
 |fix-ie6|&lt;if-ie&gt;|&nbsp;|&nbsp;|
 |ajax-progress|&lt;ajax-progress&gt;|&nbsp;|&nbsp;|
-|header|&lt;&gt;|&nbsp;|&nbsp;|
+|header|&lt;header&gt;|&nbsp;|&nbsp;|
 |app-name|&lt;h1&gt;|&nbsp;|&nbsp;|
 |live-search|&lt;live-search&gt;|&nbsp;|&nbsp;|
 |account-nav|&lt;account-nav&gt;|&nbsp;|&nbsp;|
@@ -39,7 +39,8 @@ Base &lt;page&gt; tag defined in rapid_pages.dryml
       </do>
 
       <do param="scripts">
-        <javascript param name="prototype, effects, dragdrop, controls, lowpro, hobo-rapid, application"/>
+        <javascript param name="prototype, effects, dragdrop, controls, lowpro
+                           , hobo-rapid, application"/>
         <if-ie version="lt IE 7" param="fix-ie6"><javascript name="IE7"/></if-ie>
       </do>
     </head>

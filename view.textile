@@ -6,10 +6,6 @@ table{border:1px solid black}.
 |no-wrapper|&nbsp;|&nbsp;|&nbsp;|
 |truncate|&nbsp;|&nbsp;|&nbsp;|
 
-table{border:1px solid black}.
-|_.Parameter|_.Tag|_.Description|_.Default Content|
-|&nbsp;|&lt;&gt;|&nbsp;|&nbsp;|
-
 &lt;view&gt; tag defined in rapiddryml 
 <pre>
 <code>

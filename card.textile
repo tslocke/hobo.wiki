@@ -4,9 +4,9 @@ table{border:1px solid black}.
 
 table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|
-|default|&lt;card&gt;|card|&lt;header&gt;|
-|header|&lt;header:&gt;|||
-|heading|&lt;h4&gt;|&nbsp;|&lt;a&gt;&lt;name&gt;&lt;/a&gt;|
+|default|&lt;card&gt;|card|"&lt;header&gt;":http://github.com/tablatom/hobo/wikis/header |
+|header|"&lt;header:&gt;":http://github.com/tablatom/hobo/wikis/header |||
+|heading|&lt;h4&gt;|&nbsp;|&lt;a&gt;"&lt;name&gt;"http://github.com/tablatom/hobo/wikis/name&lt;/a&gt;|
 
 Here is an example from the "Agility Tutorial":http://hobocentral.net/agility-tutorial/ on how to enhance the functionality of a default tag
 <pre>

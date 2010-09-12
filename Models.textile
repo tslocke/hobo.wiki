@@ -150,3 +150,20 @@ What if you want to upload a file to your app?  You can use the  *"attachment_fu
   validates_as_attachment
 </code>
 </pre>
+
+<pre>
+<code>
+D:\workspace\Agility\vendor\plugins>dir
+ Volume in drive D is DATA
+ Volume Serial Number is 1440-4E18
+
+ Directory of D:\workspace\Agility\vendor\plugins
+
+10/06/2008  04:05 PM    <DIR>          attachment_fu
+10/06/2008  03:20 PM    <DIR>          hobo
+               0 File(s)              0 bytes
+               4 Dir(s)  176,363,552,768 bytes free
+
+D:\workspace\Agility\vendor\plugins>
+</code>
+</pre>

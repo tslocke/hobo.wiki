@@ -16,9 +16,9 @@ New Documentation:
 
 Existing Documentation:
 
-* [[What is Hobo]]
+* [[About]]
 * [[Tutorials]]
-* [[Installation Instructions]]
+* [[Installation]]
 * [[DRYML]]
 * [[Models]]
 * [[Security/Permissions]]

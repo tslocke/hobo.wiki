@@ -2,7 +2,7 @@ Hobo automatically generates views but as apps get more complex the developers w
 
 Types of views:
 
-*show.dryml
-*index.dryml
-*edit.dryml
-*new.dryml
+ *show.dryml
+ *index.dryml
+ *edit.dryml
+ *new.dryml

@@ -7,7 +7,7 @@ table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|
 |&nbsp;|&nbsp;|&nbsp;|&nbsp;|
 
-<section> tag defined in rapid_document_tags.dryml
+&lt;section&gt; tag defined in rapid_document_tags.dryml
 <pre>
 <code>
 <def tag="section" attrs="empty, with-flash-messages">

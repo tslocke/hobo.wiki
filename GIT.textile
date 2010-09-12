@@ -10,11 +10,11 @@ rails <appname>
 cd <appname>/vendor/plugins
 git clone git://github.com/tablatom/hobo.git
 cd ../..
-script/generate hobo --add-routes
-script/generate hobo_rapid --import-tags
-script/generate hobo_user_model user
-script/generate hobo_user_controller user
-script/generate hobo_front_controller front --delete-index --add-routes 
+ruby script/generate hobo --add-routes
+ruby script/generate hobo_rapid --import-tags
+ruby script/generate hobo_user_model user
+ruby script/generate hobo_user_controller user
+ruby script/generate hobo_front_controller front --delete-index --add-routes 
 
 </code>
 </pre>

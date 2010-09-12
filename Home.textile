@@ -8,4 +8,8 @@ I've found a *"screencast":http://screencasts.hobocentral.net/hobo-pod-screencas
 
 Feel free to "add":http://github.com/tablatom/hobo/wikis/home/edit more documentation, if you know any floating around.
 
+New Documentation:
+
+* [[Lifecycles]]
+
 ---

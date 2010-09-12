@@ -1,6 +1,6 @@
 table{border:1px solid black}.
 |_.Attribute|_.Description|_.Default Value|_.Example|
-|empty|show footer if empty|not to show footer|&nbsp;|
+|empty|show footer if body is blank|not to show footer when blank|&nbsp;|
 
 *lt;footer*gt; tag rapid_document_tags.dryml 
 <pre>

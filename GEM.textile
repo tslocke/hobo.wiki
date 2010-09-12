@@ -1,7 +1,7 @@
 From Try It tutorial - for more complete instruction *"click here":http://hobocentral.net/two-minutes/* 
 <br/>
 
-.code
+@code@
 gem update --system
 gem sources -a http://gems.github.com
 gem install hobo

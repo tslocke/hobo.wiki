@@ -1,7 +1,6 @@
-polymorhic: &lt;form for="[ModelName]"&gt;
 table{border:1px solid black}.
 |_.Attribute|_.Description|_.Default Value|_.Example|
-|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
+|names|&nbsp;|&nbsp;|&nbsp;|
 
 table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|

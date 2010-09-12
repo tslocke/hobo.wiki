@@ -6,7 +6,7 @@ Types of views: (this example assumes a "project" model and controller)
 * index.dryml - Index shows all the records - http://localhost:3000/projects
 * edit.dryml - Edit page for editing a single record - http://localhost:3000/projects/3/edit
 * new.dryml - New page for adding a record to a table - http://localhost:3000/projects/1/edit
-* _<partial>.dryml - Partial page for ajax page updates
+* _&lt;partial&gt;.dryml - Partial page for ajax page updates
 
 What do the automatically generated dryml templates look like?
 

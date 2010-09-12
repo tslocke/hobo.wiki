@@ -1,4 +1,4 @@
-documentation under constructions untested!
+documentation under construction untested!
 
 Lifecycles allow you to set up email account verification and other state changes
 

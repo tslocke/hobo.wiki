@@ -1,4 +1,103 @@
-Lifecycles allow you to set up email account verification and other state changes
+Lifecycles are a feature of Hobo that lets you describe the possible states that a model object can be in, and define transitions between those states. Hobo can then use this information to generate some controller code for you (e.g. it automatically creates basic pages for all transitions).
+
+h3. Lifecycle definition
+
+Lifecycles are declared in the model class inside a block:
+
+<code>lifecycle do
+...
+end</code>
+
+Inside the block, you can use the methods listed below to define the states and transitions:
+
+<code>state :active [, :inactive, :blocked, ...]</code>
+
+Defines a list of states in which the model object can be.
+
+<code>state :active { ... }</code>
+
+The code inside the given block will be executed on the object after it completes transition to the given state.
+
+<code>initial_state :inactive { ... }</code>
+
+Defines a state, indicating that after the object is created, it should be set to this state.
+
+<code>create :anybody, :signup,
+    :params => [:username, :email, :password, ...],
+    :become => :inactive,
+    :new_key => true,
+    :if => Proc.new {...} / :method_name
+    do ... end</code>
+
+Defines a creator action, that is, an action which creates the model object. Declaring such action (named "signup" here) will make Hobo automatically create two controller actions for you:
+
+* signup, which shows a form;
+* do_signup, which processes the form, creates a new model object, assigns parameters from the form to object's fields, checks all conditions, saves the object and runs callback code.
+
+The parameters that create accepts are:
+
+* first parameter - tells who can run the action:
+** :anybody - anyone can (even guest users); in the case of the user signup action, we obviously want guest users to be able to sign up
+** :nobody - no one can call it directly, and the controller actions will not be created; this action will be called only manually in your code, like this: @object.lifecycle.signup(:nobody)
+** :self - can only be called if self == current_user (only makes sense in User model)
+** name of a relationship (e.g. :owner) - can be called if current user is assigned to that field (current_user == self.owner); if the field is empty, then current_user is assigned to it during the action
+** [:owner, :admin, ...] - as above, but gives several possibilities
+* second parameter - name of the action
+* :params - a list of form fields whose values will be assigned to the object's attributes (other fields are ignored)
+* :become - the state that the object will be put in (unnecessary if you have defined initial_state)
+* :new_key - if true, it will generate a new activation key and store it in a model field
+* :if - a condition that must be met before the action can be run; given either as a block { |model_object, current_user| ... }, or as a method name (:method_name, called as @model_object.method_name(current_user))
+* if a block is given, it will be executed on the object after the action is completed
+
+<code>transition :with_key, :activate,
+    {:inactive => :active} / {[:inactive, :blocked, ...] => :active},
+    :update => [:password, :password_confirmation, ...],
+    :new_key => true,
+    :if => ...,
+    do ... end</code>
+
+Defines a transition action, i.e. an action that switches the model object from one state to another. Just like create definition, this will create two actions for you. The do_something action will assign parameters from the form to an existing object, check conditions, change its state, save it, and run callback code.
+
+Parameters to transition definition are:
+
+* two first parameters - just like in create, except the "who" parameter can take one additional option: :with_key, which means that anyone can call it as long as they provide a valid activation key in a URL parameter
+* third parameter - defines the state before and after the transition; either {:from_state => :to_state}, or {[list of possible entry states] => :target_state}
+* :update - like :params in create
+* :new_key, :if, block - like in create
+
+<code>precondition { ... }</code>
+
+Precondition block defines conditions that must be satisfied before any creator action may be executed. Commands in the block are executed on the object that is being created (using instance_eval), and it will only be created if the last one returns true.
+
+<code>invariant { ... }</code>
+
+This is similar to precondition in that it also defines a condition, but this time the condition is verified before any transition or creation action.
+
+
+h3. Lifecycle usage
+
+And this is how you can use the lifecycle from your code:
+
+<code># generate an activation key
+@obj.lifecycle.generate_key
+
+# run a creator action 'signup'
+@obj.lifecycle.signup(current_user/:nobody, [attributes...])
+
+# run a transition 'activate'
+@obj.lifecycle.activate(current_user/:nobody, [attributes...])
+
+# check if an action can be called
+@obj.lifecycle.can_signup?(user, [attributes...])
+@obj.lifecycle.can_activate?(user, [attributes...])
+
+# switch to a state, without calling a transition (it takes into account the invariants and state callback blocks)
+@obj.lifecycle.become :active</code>
+
+
+h3. Example - email verification after signup
+
+Lifecycles allow you to set up email account verification.
 
 <i>These instructions will probably change in the future but here is how you can get it working now.</i>
 
@@ -40,44 +139,38 @@ first we change the initial state to :inactive and then we have to add the activ
 </code>
 </pre>
 
-then change the state for the create call
+then change the state for the create call, and make it generate a new activation key (:new_key)
 
 <pre>
 <code>
 ...
     create :anybody, :signup, 
            :params => [:username, :email_address, :password, :password_confirmation],
-           :become => :inactive, :if => proc {|_, u| u.guest?}
+           :become => :inactive, :if => proc {|_, u| u.guest?}, :new_key => true
 ...
 </code>
 </pre>
 
-add some code to get it to email the user and save the activation key
+also, add some code to make it send an email to the user
 
 <pre>
 <code>
 ...
     create :anybody, :signup, 
            :params => [:username, :email_address, :password, :password_confirmation],
-           :become => :inactive, :if => proc {|_, u| u.guest?} do
-      activation_key = lifecycle.generate_key
-      UserMailer.deliver_activation(self, activation_key)             
-      connection.execute("UPDATE users SET key_timestamp='" 
-         + key_timestamp.to_s[0..key_timestamp.to_s.length-4] + "' WHERE id=" + id.to_s + ";")
+           :become => :inactive, :if => proc {|_, u| u.guest?}, :new_key => true do
+      UserMailer.deliver_activation(self, lifecycle.key)
     end
 
 ...
 </code>
 </pre>
 
-add the transition from inactive to active
+add the transition from inactive to active, which requires a valid key
 
 <pre>
 <code>
 ...
-         + key_timestamp.to_s[0..key_timestamp.to_s.length-4] + "' WHERE id=" + id.to_s + ";")
-    end
-
     transition :with_key, :activate, { :inactive => :active } 
 ...
 </code>
@@ -119,7 +212,7 @@ The <%= @app_name %> team.
 </pre>
 
 
-When the user clicks on the mailed link we need to respond so in the UsersController we need to add an activate method to handle the activate  action
+Hobo automatically creates activate and do_activate actions for us. So when a user clicks on the link, they will get a page with an "activate" button and no additional fields, and when they click it, the account will be activated. If you want the activation to happen automatically after the user clicks the link, override the activate method so that it calls what do_activate calls:
 
 <pre>
 <code>
@@ -130,15 +223,9 @@ class UsersController < ApplicationController
   auto_actions :all, :except => [ :index, :create ]
 
   def activate
-    theuser = User.find(params["id"])
-    if theuser and (Digest::SHA1.hexdigest("#{theuser.id}-inactive-#{theuser.key_timestamp.getutc}")==params["key"])
-      puts "UPDATE users SET state='active' WHERE id=" + theuser.id.to_s + ";"
-      User.connection.execute("UPDATE users SET state='active' WHERE id=" + theuser.id.to_s + ";")
+    do_transition_action :activate do
       flash[:notice] = "Your account was successfully activated, you may login now"
       redirect_to(login_url(User))
-    else
-      flash[:notice] = "Unable to activate account at this time"
-      redirect_to home_page
     end
   end
 

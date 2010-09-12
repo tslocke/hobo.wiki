@@ -85,7 +85,7 @@ Might look like this:
 </code>
 </pre>
 
-There is a lot of good template info in the *"Agility Tutorial.":http://hobocentral.net/agility-tutorial/*
+There is a lot of good dryml instruction in the *"Agility Tutorial.":http://hobocentral.net/agility-tutorial/*
 
 When pulling up the index for the entire site no model is specified 
 <pre>

@@ -261,4 +261,4 @@ end
 </code>
 </pre>
 
-For email delivery to work there needs to be a functioning email delivery system on your server i.e. postfix.
+For email delivery to work there needs to be a functioning email delivery system on your server e.g. postfix.

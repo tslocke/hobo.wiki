@@ -205,7 +205,7 @@ Then a transition from :inactive to :active which requires a valid key
 </code>
 </pre>
 
-Now to get the activation email sent to the user, in the UserMailer model add an activation method. 
+To get the activation email sent to the user, in the UserMailer model add an activation method. 
 
 <pre>
 <code>
@@ -261,4 +261,4 @@ end
 </code>
 </pre>
 
-For email delivery to work there needs to be a functioning email delivery system on your server, i.e. postfix.
+For email delivery to work there needs to be a functioning email delivery system on your server i.e. postfix.

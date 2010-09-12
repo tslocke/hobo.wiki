@@ -13,8 +13,7 @@ Documentation:
 * [[Lifecycles]]
 * [[Tutorials]]
 * [[Installation]]
-* [[DRYML_Tag_Reference]]
-* [[Tags]]
+* [[DRYML_Tag_reference]]
 * [[Models]]
 * [[Ajax]]
 * [[Uploading]] with *"attachment_fu":http://svn.techno-weenie.net/projects/plugins/attachment_fu/README*

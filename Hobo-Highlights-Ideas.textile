@@ -1,0 +1,6 @@
+* Dryml parameter replacement/addition/removal 
+* Tag creation, extension of rapid tags, polymorphic tags 
+* Hobo fields and migrations
+* Hobo ajax, parts and updates, smart removal 
+* Ajax style editors, input-many, autocompleters 
+* Permissions - how links disappear when you don't have sufficient permissions

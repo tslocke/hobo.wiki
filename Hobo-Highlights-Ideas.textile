@@ -13,3 +13,5 @@ Please add your ideas for features that should be highlighted here.
 * Viewhints, tweaking forms without overrides
 * Hobo ruby extensions like .* and .try
 * Collections and cards
+* Table plus, actually all the rapid plus tags
+* Navigation menus

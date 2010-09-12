@@ -1,0 +1,17 @@
+table{border:1px solid black}.
+|_.Attribute|_.Description|_.Default Value|_.Example|
+|empty|display header if it is empty|not to display if empty|&nbsp;|
+
+table{border:1px solid black}.
+|_.Parameter|_.Tag|_.Description|_.Default Content|
+|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
+
+Base &lt;header&gt; tag defined in rapid_document_tags.dryml
+<pre>
+<code>
+<def tag="header" attrs="empty">
+  <set body="&parameters.default"/>
+  <div class="header" merge-attrs if="&!body.blank? || empty"><%= body %></div>
+</def>
+</code>
+</pre>

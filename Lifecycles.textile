@@ -82,3 +82,30 @@ add the transition from inactive to active
 ...
 </code>
 </pre>
+
+When the user clicks on the mailed link we need to respond so in the UsersController we need to add an activate method to handle the action
+
+<pre>
+<code>
+class UsersController < ApplicationController
+
+  hobo_user_controller
+
+  auto_actions :all, :except => [ :index, :create ]
+
+  def activate
+    theuser = User.find(params["id"])
+    if theuser and (Digest::SHA1.hexdigest("#{theuser.id}-inactive-#{theuser.key_timestamp.getutc}")==params["key"])
+      puts "UPDATE users SET state='active' WHERE id=" + theuser.id.to_s + ";"
+      User.connection.execute("UPDATE users SET state='active' WHERE id=" + theuser.id.to_s + ";")
+      flash[:notice] = "Your account was successfully activated, you may login now"
+      redirect_to(login_url(User))
+    else
+      flash[:notice] = "Unable to activate account at this time"
+      redirect_to home_page
+    end
+  end
+
+end
+</code>
+</pre>

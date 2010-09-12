@@ -16,6 +16,7 @@ Which creates a link to call a custom controller method rem_proj.  So in the con
 <code>
 class UsersController < ApplicationController
 
+
   def rem_proj
     mp = Project.find(params["id"])
     mp.status = "hidden"
@@ -76,10 +77,31 @@ Now for the controller code:
   def show
     @user = current_user
     @new_projects      = @user.new_projects       if params["sort"].nil?
-    @new_projects      = @user.new_projects.sort      {|a,b| a[params["sort"]] <=> b[params["sort"]]} unless params["sort"].nil?
+    @new_projects      = @user.new_projects.sort      
+              {|a,b| a[params["sort"]] <=> b[params["sort"]]} unless params["sort"].nil?
   end
 
+  def rem_proj
+    mp = Project.find(params["id"].to_s)
+    mp.status = "hidden"
+    mp.save
+    @user = current_user
+    @new_projects = @user.new_projects
+    render :partial => "userproject", :object => @new_projects
+  end
+</code>
+</pre>
+Note the "userproject"  we will need a partial template for this.
 
+The template gets named _userporject.dryml and goes in the views/<model> directory for the controller.
+_userproject.dryml
+<pre>
+<code>
+<% 
+  @new_projects = userproject[0]
+  @selected_projects = userproject[1]
+%>
 
+       <user-projects/>
 </code>
 </pre>

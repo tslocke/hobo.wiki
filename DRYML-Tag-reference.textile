@@ -5,6 +5,7 @@
 * [[flash-messages]]
 * [[header]]
 * [[index-page]]
+* [[javascript]]
 * [[new-page]]
 * [[page]]
 * [[section]]

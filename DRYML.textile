@@ -71,6 +71,18 @@ D:\workspace\Agility\app\views\<model-name>s\index.dryml
 </code>
 </pre>
 
+Might look like this:
+
+<pre>
+<code>
+<index-page>  
+  <content-body:>
+	This is where you could replace the standard body your own stuff
+  </content-body:>
+</index-page>
+</code>
+</pre>
+
 When pulling up the index for the entire site no model is specified 
 <pre>
 <code>

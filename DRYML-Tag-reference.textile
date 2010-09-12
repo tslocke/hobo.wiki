@@ -3,3 +3,4 @@
 * [[index-page]]
 * [[show-page]]
 * [[edit-page]]
+* [[new-page]]

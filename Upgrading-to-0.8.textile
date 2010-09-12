@@ -7,8 +7,8 @@ You need to run some generators again. Be careful not to overwrite your code! Th
 <pre><code>
 ./script/generate hobo
 ./script/generate hobo_rapid
-./script/generate hobo_user_model User
-./script/generate hobo_front_controller Front
+./script/generate hobo_user_model user
+./script/generate hobo_front_controller front
 </code></pre>
 
 h2. The @<page>@ tag

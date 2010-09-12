@@ -1,0 +1,6 @@
+*"From Try It Tutorial"http://hobocentral.net/two-minutes/" For more complete instruction click here
+<br/>
+
+gem update --system
+gem sources -a http://gems.github.com
+gem install hobo

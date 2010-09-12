@@ -119,7 +119,7 @@ The <%= @app_name %> team.
 </pre>
 
 
-When the user clicks on the mailed link we need to respond so in the UsersController we need to add an activate method to handle the action
+When the user clicks on the mailed link we need to respond so in the UsersController we need to add an activate method to handle the activate  action
 
 <pre>
 <code>

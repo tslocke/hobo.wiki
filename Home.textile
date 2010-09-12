@@ -1,3 +1,8 @@
+h2. Warning
+
+The documentation on this wiki is out of date.  Current documentation lives at "the cookbook":http://cookbook.hobocentral.net.  If you want to contribute, add a recipe to the cookbook.   If you wish to change the manual, you can fork the "cookbook on github":http://github.com/tablatom/hobocookbook and send a pull request
+
+
 h2. Upgrading to Hobo 0.8
 
 Please see [[upgrading to 0.8]] for the latest low-down on things you'll need to watch out for when upgrading.

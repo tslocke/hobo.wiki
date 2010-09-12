@@ -1,3 +1,2 @@
-[[table tag]]
-<br/>
-[[table-plus tag]]
+* [[table tag]]
+* [[table-plus tag]]

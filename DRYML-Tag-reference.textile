@@ -2,6 +2,7 @@
 * [[edit-page]]
 * [[form]]
 * [[flash-messages]]
+* [[header]]
 * [[index-page]]
 * [[new-page]]
 * [[section]]

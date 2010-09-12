@@ -3,6 +3,6 @@ From Try It tutorial - for more complete instruction *"click here":http://hoboce
 
 <code>
     $  gem update --system
-<br>    $  gem sources -a http://gems.github.com
+    $  gem sources -a http://gems.github.com
     $  gem install hobo
 </code>

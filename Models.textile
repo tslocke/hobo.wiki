@@ -60,3 +60,39 @@ D:\workspace\TryHobo\app\models>dir
 D:\workspace\TryHobo\app\models>
 </code>
 </pre>
+
+Lets look at my_model.rb
+
+<pre>
+<code>
+class MyModel < ActiveRecord::Base
+
+  hobo_model # Don't put anything above this
+
+  fields do
+    timestamps
+  end
+
+
+  # --- Hobo Permissions --- #
+
+  def creatable_by?(user)
+    user.administrator?
+  end
+
+  def updatable_by?(user, new)
+    user.administrator?
+  end
+
+  def deletable_by?(user)
+    user.administrator?
+  end
+
+  def viewable_by?(user, field)
+    true
+  end
+
+end
+
+</code>
+</pre>

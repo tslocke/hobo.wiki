@@ -36,7 +36,7 @@ rails -d mysql <appname>
 </code>
 </pre>
 
-If you are on windows and would like batch file that does all this for you paste this into a text editor and save as githobo.bat
+If you are on windows and would like batch file that does all this for you paste this into a text editor and save as githobo.bat. If you put it in \windows\system32 you should be able to execute it from anywhere.
 
 <pre>
 <code>

@@ -3,6 +3,7 @@
 gem update --system
 gem install --remote sqlite3-ruby  (windows gem install --remote sqlite3-ruby --version 1.2.2
 gem install rails
+gem install hobo
 
 rails <appname>
 cd <appname>/vendor/plugins

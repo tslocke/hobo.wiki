@@ -6,7 +6,7 @@ gem install rails
 
 rails <appname>
 cd <appname>/vendor/plugins
-git clone http://github.com/tablatom/hobo.git
+git clone git://github.com/tablatom/hobo.git
 cd ../..
 script/generate hobo --add-routes
 script/generate hobo_rapid --import-tags
@@ -17,21 +17,10 @@ script/generate hobo_front_controller front --delete-index --add-routes
 </code>
 </pre>
 
-If you are not behind a restrictive firewall you can use the faster git:// protocol
+If you are behind a restrictive firewall you can use the slower http:// protocol
 
 <pre>
 <code>
-gem install rails --include-dependencies
-
-rails <appname>
-cd <appname>/vendor/plugins
-git clone git://github.com/tablatom/hobo.git
-cd ../..
-script/generate hobo --add-routes
-script/generate hobo_rapid --import-tags
-script/generate hobo_user_model user
-script/generate hobo_user_controller user
-script/generate hobo_front_controller front --delete-index --add-routes 
-
+git clone http://github.com/tablatom/hobo.git
 </code>
 </pre>

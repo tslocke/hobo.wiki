@@ -2,7 +2,8 @@
 <pre>
 <code>
 <def tag="page-nav">
-  <%= will_paginate this, attributes.symbolize_keys.reverse_merge(:inner_window => 2, :prev_label => "&laquo; Prev") %>
+  <%= will_paginate this, attributes.symbolize_keys.reverse_merge
+       (:inner_window => 2, :prev_label => "&laquo; Prev") %>
 </def>
 </code>
 </pre>

@@ -1,3 +1,4 @@
+polymorhic: &lt;edit-page for="[ModelName]"&gt;
 table{border:1px solid black}.
 |_.Attribute|_.Description|_.Default Value|_.Example|
 

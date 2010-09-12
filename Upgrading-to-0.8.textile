@@ -91,13 +91,16 @@ Then...
 
 Add to application.dryml (or front_site.dryml if you have subsites):
 
-@<include src="taglibs/auto/rapid/cards"/>@
-@<include src="taglibs/auto/rapid/pages"/>@
-@<include src="taglibs/auto/rapid/forms"/>@
+<pre><code>
+<include src="taglibs/auto/rapid/cards"/>
+<include src="taglibs/auto/rapid/pages"/>
+<include src="taglibs/auto/rapid/forms"/>
+</code></pre>
 
 For each additional sub-site (e.g. admin) include the sub-site specific auto taglibs in the sub-site's shared taglib, e.g. in app/views/taglibs/admin_site.dryml:
 
-@<include src="taglibs/auto/admin/rapid/cards"/>@
-@<include src="taglibs/auto/admin/rapid/pages"/>@
-@<include src="taglibs/auto/admin/rapid/forms"/>@
-
+<pre><code>
+<include src="taglibs/auto/admin/rapid/cards"/>
+<include src="taglibs/auto/admin/rapid/pages"/>
+<include src="taglibs/auto/admin/rapid/forms"/>
+</code></pre>

@@ -4,11 +4,11 @@ table{border:1px solid black}.
 table{border:1px solid black}.
 |_.Parameter|_.Tag|_.Description|_.Default Content|
 |body|&lt;body&gt;|page body||
-|content|&lt;content&gt;| |content-header content-body|
-|content-header|&lt;header&gt;| |heading, count|
+|content|&lt;content&gt;|&nbsp;|content-header content-body|
+|content-header|&lt;header&gt;|&nbsp; |heading, count|
 |heading|&lt;h2&gt;|page heading|page title|
 |count|&lt;p&gt;|page heading|record count|
-|content-body|&lt;section&gt;| |new link, navigation controls, collection|
+|content-body|&lt;section&gt;|&nbsp;|new link, navigation controls, collection|
 |top-page-nav|&lt;page-nav&gt;|navigation control||
 |bottom-page-nav|&lt;page-nav&gt;|navigation control||
 |collection|&lt;collection&gt;|list of records||

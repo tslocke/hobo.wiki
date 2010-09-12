@@ -1,4 +1,5 @@
 navigation control
+<br>context:  &lt;do with="&current_user"&gt;
 table{border:1px solid black}.
 |_.Attribute|_.Description|_.Default Value|_.Example|
 |&nbsp;|&nbsp;|&nbsp;|&nbsp;|

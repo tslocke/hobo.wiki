@@ -41,7 +41,7 @@ What do the automatically generated dryml templates look like?
 </code>
 </pre>
 
-If you have hobo 0.80 you can see these automatically generate templates in <proj>/app/views/taglibs/auto/rapid
+If you have Hobo 0.80 you can see these automatically generate templates in <proj>/app/views/taglibs/auto/rapid
 <pre>
 <code>
 D:\workspace\OnTrack\app\views\taglibs\auto\rapid>dir
@@ -63,3 +63,11 @@ D:\workspace\Agility\app\views\taglibs\auto\rapid>
 </pre>
 
 DRYML makes it easy to override just the parts of the view that you want to.
+
+Example: to override the index page for the project controller create an index.dryml file in:
+
+<pre>
+<code>
+D:\workspace\Agility\app\views\project\index.dryml
+</code>
+</pre>
